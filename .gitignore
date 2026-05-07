@@ -10,6 +10,7 @@ site/shots/
 site/node_modules
 violerts_for_figma.zip
 figma_bundle/
+# pics/ is tracked: showcase screenshots committed to repo
 
 # Editor
 .vscode/
