@@ -1,0 +1,17 @@
+# Build / runtime
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local artifacts (large, regenerable)
+site/shots/
+site/node_modules
+violerts_for_figma.zip
+figma_bundle/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store

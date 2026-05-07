@@ -1,0 +1,369 @@
+<html lang="en"><head><style>.pac-container{background-color:#fff;position:absolute!important;z-index:1000;border-radius:2px;border-top:1px solid #d9d9d9;font-family:Arial,sans-serif;-webkit-box-shadow:0 2px 6px rgba(0,0,0,.3);box-shadow:0 2px 6px rgba(0,0,0,.3);-webkit-box-sizing:border-box;box-sizing:border-box;overflow:hidden}.pac-logo:after{content:"";padding:1px 1px 1px 0;height:18px;-webkit-box-sizing:border-box;box-sizing:border-box;text-align:right;display:block;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3.png);background-position:100%;background-repeat:no-repeat;-webkit-background-size:120px 14px;background-size:120px 14px}.hdpi.pac-logo:after{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3_hdpi.png)}.pac-item{cursor:default;padding:0 4px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;line-height:30px;text-align:left;border-top:1px solid #e6e6e6;font-size:11px;color:#515151}.pac-item:hover{background-color:#fafafa}.pac-item-selected,.pac-item-selected:hover{background-color:#ebf2fe}.pac-matched{font-weight:700}.pac-item-query{font-size:13px;padding-right:3px;color:#000}.pac-icon{width:15px;height:20px;margin-right:7px;margin-top:6px;display:inline-block;vertical-align:top;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons.png);-webkit-background-size:34px 34px;background-size:34px}.hdpi .pac-icon{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons_hdpi.png)}.pac-icon-search{background-position:-1px -1px}.pac-item-selected .pac-icon-search{background-position:-18px -1px}.pac-icon-marker{background-position:-1px -161px}.pac-item-selected .pac-icon-marker{background-position:-18px -161px}.pac-placeholder{color:gray}sentinel{}
+</style><meta charset="utf-8"><link rel="icon" href="/favicon.png"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><meta name="theme-color" content="#eff2f5"><meta name="description" content="Violerts"><link rel="apple-touch-icon" href="/icon-512.png"><link rel="manifest" href="/manifest.json"><title>FAQ | Violerts</title><link href="/static/css/2.cf66c327.chunk.css" rel="stylesheet"><link href="/static/css/main.1df69ecb.chunk.css" rel="stylesheet"><style data-react-tooltip="true">.__react_component_tooltip {
+  border-radius: 3px;
+  display: inline-block;
+  font-size: 13px;
+  left: -999em;
+  opacity: 0;
+  position: fixed;
+  pointer-events: none;
+  transition: opacity 0.3s ease-out;
+  top: -999em;
+  visibility: hidden;
+  z-index: 999;
+}
+.__react_component_tooltip.allow_hover, .__react_component_tooltip.allow_click {
+  pointer-events: auto;
+}
+.__react_component_tooltip::before, .__react_component_tooltip::after {
+  content: "";
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+.__react_component_tooltip.show {
+  opacity: 0.9;
+  margin-top: 0;
+  margin-left: 0;
+  visibility: visible;
+}
+.__react_component_tooltip.place-top::before {
+  bottom: 0;
+  left: 50%;
+  margin-left: -11px;
+}
+.__react_component_tooltip.place-bottom::before {
+  top: 0;
+  left: 50%;
+  margin-left: -11px;
+}
+.__react_component_tooltip.place-left::before {
+  right: 0;
+  top: 50%;
+  margin-top: -9px;
+}
+.__react_component_tooltip.place-right::before {
+  left: 0;
+  top: 50%;
+  margin-top: -9px;
+}
+.__react_component_tooltip .multi-line {
+  display: block;
+  padding: 2px 0;
+  text-align: center;
+}</style><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/common.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/util.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/controls.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/places_impl.js"></script></head><body class="dark-mode"><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"><div class="app"><nav class="navbar navbar-dark top-nav app-header"><div class="container-fluid"><div><span class="navbar-brand svg-logo-wrapper"><a href="/"><img src="/violerts-logo-3-white.png" class="logo logo-beta" alt="violerts"></a></span><span class="contact-icon-wrapper"><span data-for="2" data-tip="1-212-401-6011" data-place="bottom" data-effect="solid" currentitem="false"><a href="tel:12124016011"><i class="bi bi-telephone"></i></a><div class="__react_component_tooltip ted94ef75-b445-4b5f-9f97-49952c1d8079 place-top type-dark" id="2" data-id="tooltip"><style aria-hidden="true">
+  	.ted94ef75-b445-4b5f-9f97-49952c1d8079 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.ted94ef75-b445-4b5f-9f97-49952c1d8079.place-top {
+        margin-top: -10px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-bottom {
+        margin-top: 10px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-left {
+        margin-left: -10px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-right {
+        margin-left: 10px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .ted94ef75-b445-4b5f-9f97-49952c1d8079.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span><span class="contact-icon-wrapper"><span data-for="3" data-tip="admin@violerts.com" data-place="bottom" data-effect="solid" currentitem="false"><a href="mailto:admin@violerts.com"><i class="bi bi-envelope"></i></a><div class="__react_component_tooltip tab379d2a-6b78-4937-a551-90f063b64ee9 place-top type-dark" id="3" data-id="tooltip"><style aria-hidden="true">
+  	.tab379d2a-6b78-4937-a551-90f063b64ee9 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.tab379d2a-6b78-4937-a551-90f063b64ee9.place-top {
+        margin-top: -10px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-bottom {
+        margin-top: 10px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-left {
+        margin-left: -10px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-right {
+        margin-left: 10px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .tab379d2a-6b78-4937-a551-90f063b64ee9.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></div><span class="app-header-right"><div class="app-header-desktop-search"><div class="google-address-search"><input type="text" class="form-control pac-target-input" placeholder="Address" autocomplete="new-password"></div><div class="block-and-lot-search"><div class="input-group block-and-lot"><input type="text" class="form-control block-input" placeholder="Block" value=""><input type="text" class="form-control lot-input" placeholder="Lot" value=""><select class="form-select borough-select" placeholder="Borough"><option value="1">Manhattan</option><option value="2">Bronx</option><option value="3">Brooklyn</option><option value="4">Queens</option><option value="5">Staten Island</option></select><button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button></div></div></div><span class="cart-link-wrapper"><a class="cart-link" href="/cart"><i class="bi bi-cart3"></i></a></span><div class="account-dropdown"><div class="vio-dropdown-container "><button class="vio-dropdown-button btn btn-primary  no-text"><span class="vio-dropdown-button-icon"><i class="bi bi-person-circle"></i></span><span></span></button></div></div></span></div></nav><div class="faq-page"><div class="faq-container"><div class="faq-contents"><div class="faq-page-header"><span>Frequently Asked Questions</span><img class="violerts-logo" src="/violerts-monogram.png" alt="Violerts logo"></div><div class="faq-section"><div class="section-header"><span>Learn More About Violerts</span></div><div><div class="faq-item"><div class="question"><span>What is Violerts?</span><span>+</span></div><div class="answer hidden">Violerts is a property compliance monitoring tool that provides real-time alerts on complaints, violations, and work applications related to your property. It also delivers detailed property reports to keep you informed.</div></div><div class="faq-item"><div class="question"><span>Where does Violerts collect property compliance data from?</span><span>+</span></div><div class="answer hidden">Violerts gathers property data directly from official NYC agencies such as Department of Buildings [DOB], Housing Preservation and Development [HPD], Fire Department of New York [FDNY], Department of Transportation [NYC DOT], and even New York State databases.</div></div><div class="faq-item"><div class="question"><span>Can I search for any property on Violerts?</span><span>+</span></div><div class="answer hidden">Property searches on Violerts are limited to the New York City Metropolitan Area, including Manhattan, Queens, Brooklyn, the Bronx, and Staten Island.</div></div><div class="faq-item"><div class="question"><span>What if I search for a property in NYC and data is unavailable?</span><span>+</span></div><div class="answer hidden">If you encounter an error while searching for a NYC property, please report the missing property using the button on the page or contact us via the chatbot. Our team will investigate the issue and provide an update once it is resolved.</div></div></div></div><div class="faq-section"><div class="section-header"><span>Learn More About Property Alerts and Notifications</span></div><div><div class="faq-item"><div class="question"><span>What types of alerts will I receive?</span><span>+</span></div><div class="answer hidden">You will receive real-time alerts in your portfolio via email when Violerts detects new violations, complaints, or work.</div></div><div class="faq-item"><div class="question"><span>Can I sign up for notifications to keep track of any changes in my property?</span><span>+</span></div><div class="answer hidden">You will be able to receive notifications when Violerts detects any change in violations, complaints, or work orders.</div></div><div class="faq-item"><div class="question"><span>How do I set up and manage property alert notifications?</span><span>+</span></div><div class="answer hidden">After setting up an account, you can add properties to your portfolio by clicking the "Add Property" button on the property search page or within your dashboard. Once added, you can manage notifications from the Notifications Settings section in the your portfolio, where you can customize alert frequency and preferences for each property.</div></div></div></div><div class="faq-section"><div class="section-header"><span>Learn More About My Account</span></div><div><div class="faq-item"><div class="question"><span>How do I create an account?</span><span>+</span></div><div class="answer hidden"><span>You can create a Violerts account by clicking <a href="/sign-up">Sign Up</a> under the profile icon on the upper right corner of the homepage or dashboard. From there, please proceed to provide your email, name, password, and phone number.</span></div></div><div class="faq-item"><div class="question"><span>Is my data secure with Violerts?</span><span>+</span></div><div class="answer hidden"><span>Yes! Violerts takes your privacy seriously and uses industry-standard encryption to protect your information including emails, phone numbers and payment details For more details, please review our <a href="/use-policy">Privacy Policy</a>.</span></div></div></div></div><div class="faq-section"><div class="section-header"><span>Learn More About Support &amp; Contact</span></div><div><div class="faq-item"><div class="question"><span>How can I contact Violerts for support?</span><span>+</span></div><div class="answer hidden">The Violerts team is here to help! You can reach us through the chatbot in the bottom right corner of the page, email us at admin@violerts.com, or call us at (212) 401-6011. Whether you need help adding a property to your portfolio, have questions about using Violerts, or want to report an issue, our team is ready to assist you.</div></div></div></div><div class="faq-section"><div class="section-header"><span>Dashboard Glossary</span></div><div><div class="faq-item"><div class="question"><span>FAR</span><span>+</span></div><div class="answer hidden">
+FAR, or Floor Area Ratio, is the ratio of a building’s total floor area to the size of its lot, regulating how much floor space can be developed. It is calculated by dividing the total gross floor area of the building by the area of the lot it occupies.
+
+The FAR regulation differs between commercial and residential zones. Commercial FAR typically allows for larger buildings with greater density, while residential FAR is typically more restrictive to maintain livability.
+			</div></div><div class="faq-item"><div class="question"><span>Zoning District</span><span>+</span></div><div class="answer hidden">
+A zoning district defines how land can be used in a given area. In NYC, zoning districts are categorized in three main categories: Residential (R), Commercial (C), and Manufacturing (M). Each district includes numerical designations (like R6 or C2-4) that determine building types, density, and use. Within each lot, there may be one or more zoning designations assigned—this is where the “Zoning 1/2” and “Zoning 3/4” entries on the dashboard come in.
+
+Zoning 1/2 means the lot is split between two zoning districts.
+
+Zoning 3/4 means it spans four zoning designations.
+
+This affects how much of the property can be developed under each zoning rule and often requires more complex planning or filings. Some zoning districts also have overlays (like Commercial Overlay 1 or 2) or special purpose districts with additional restrictions or incentives.
+			</div></div><div class="faq-item"><div class="question"><span>Land Use</span><span>+</span></div><div class="answer hidden">
+Land use refers to the official classification of how a property is used, based on NYC’s zoning and tax assessment categories. Unlike zoning districts, which regulate what can be built, land use codes indicate how a property is currently used—which is why you’ll often see numeric designations on the dashboard. 
+
+These numeric codes correspond to specific use categories assigned by the NYC Department of City Planning. For example: 
+
+01 – One- and Two-Family Buildings 
+
+02 – Multi-Family Walk-Up Buildings 
+
+04 – Mixed Residential &amp; Commercial 
+
+05 – Commercial &amp; Office Buildings 
+
+07 – Industrial &amp; Manufacturing 
+
+09 – Open Space &amp; Outdoor Recreation 
+
+11 – Educational Facilities 
+			</div></div><div class="faq-item"><div class="question"><span>Commercial Overlay</span><span>+</span></div><div class="answer hidden">
+A commercial overlay is a zoning designation that permits limited commercial uses—such as retail stores, restaurants, or offices—within primarily residential areas. These overlays are mapped onto residential zoning districts to support local businesses while preserving the character of the neighborhood. 
+
+On the dashboard, you'll see these labeled as Commercial Overlay 1 (C1) and Commercial Overlay 2 (C2): 
+
+C1 overlays allow low-intensity commercial uses like small service businesses, dry cleaners, and corner stores. 
+
+C2 overlays allow a broader range of commercial uses, including restaurants and repair shops, with slightly less restriction. 
+
+The rules also affect signage, building design, and how close businesses can be to residential properties. 
+			</div></div><div class="faq-item"><div class="question"><span>Building Class</span><span>+</span></div><div class="answer hidden">
+
+A building class categorizes structures based on their use and occupancy, which affects zoning regulations, tax assessments, and compliance requirements. In NYC, building classes are typically divided into residential (Class A and B), commercial, industrial, and special use categories. 
+
+Class A includes standard residential buildings like apartment complexes and one- to two-family homes. 
+
+Class B includes transient residences, such as hotels and dormitories. 
+
+Commercial classes cover office buildings, retail stores, and restaurants. 
+
+Industrial classes include factories and warehouses. 
+
+Special use classes may include government buildings, schools, and hospitals. 
+			</div></div><div class="faq-item"><div class="question"><span>HPD Multiple Dwelling</span><span>+</span></div><div class="answer hidden">HPD, or NYC’s Department of Housing Preservation &amp; Development, requires residential property owners to register as ‘multiple dwelling’ if the property contains 3 or more residential units.</div></div><div class="faq-item"><div class="question"><span>Landmark</span><span>+</span></div><div class="answer hidden">
+A structure, district, or site officially recognized by the LPC (Landmarks Preservation Commission) for its historical or architectural significance. With an LPC designation, a building is protected from unapproved alterations or demolition. 
+
+The Violerts dashboard breaks out landmark details by architect, primary style, building material, and original use.  
+			</div></div><div class="faq-item"><div class="question"><span>OER</span><span>+</span></div><div class="answer hidden">
+OER, or the NYC Office of Environmental Remediation, oversees programs that manage brownfield cleanup and environmental protection initiatives.
+			</div></div><div class="faq-item"><div class="question"><span>SRO Restricted</span><span>+</span></div><div class="answer hidden">
+An SRO, or Single Room Occupancy, restriction limits a buildings conversion to another use without city approval, typically to preserve affordable housing.  
+			</div></div><div class="faq-item"><div class="question"><span>Local Laws</span><span>+</span></div><div class="answer hidden">
+Local laws are city-specific regulations that govern building safety, energy efficiency, and compliance. Many apply citywide, while others are tailored to specific zoning districts, occupancy types, or building classifications. These laws often reflect local priorities, like sustainability or neighborhood preservation, and can vary depending on location.
+			</div></div><div class="faq-item"><div class="question"><span>DOB Complaint vs. DOB Violation</span><span>+</span></div><div class="answer hidden">
+A DOB complaint is a reported issue that may or may not lead to enforcement action. A DOB violation is an official finding of non-compliance that will lead to enforcement action.
+			</div></div><div class="faq-item"><div class="question"><span>Full Historic Information Request</span><span>+</span></div><div class="answer hidden">
+A full historic information request is made for comprehensive DOB records including permits, violations, and certificates of occupancy. This is often used in due diligence.  
+			</div></div><div class="faq-item"><div class="question"><span>ACRIS</span><span>+</span></div><div class="answer hidden">
+ACRIS, or the Automated City Register Information System, provides access to legal documents recorded against a property—such as deeds, mortgages, and other transactions. On the dashboard, this may appear as “ACRIS legals,” referring specifically to these recorded legal filings.
+			</div></div><div class="faq-item"><div class="question"><span>DOB BIS vs. DOB Now</span><span>+</span></div><div class="answer hidden">
+DOB BIS, or Building Information System, is the older system for viewing permits, complaints, and violations with the DOB. DOB Now is the modernized portal for filings, payments, and permit applications. 
+			</div></div><div class="faq-item"><div class="question"><span>Open Data</span><span>+</span></div><div class="answer hidden">
+NYC Open Data is free public data published by a broader range of public databases.
+			</div></div><div class="faq-item"><div class="question"><span>CO vs. TCO</span><span>+</span></div><div class="answer hidden">
+A CO, or Certificate of Occupancy, is a permanent document issued by the DOB confirming that a building complies with all applicable codes and is safe for its intended use. A TCO, or Temporary Certificate of Occupancy, allows for partial or temporary occupancy while final approvals or outstanding work are completed. TCOs must be renewed periodically until a full CO is obtained.
+			</div></div><div class="faq-item"><div class="question"><span>TUP</span><span>+</span></div><div class="answer hidden">
+A TUP, or Temporary Use Permit, is issued to allow short-term activities or occupancy that would not normally comply with zoning regulations
+			</div></div><div class="faq-item"><div class="question"><span>Public Assembly</span><span>+</span></div><div class="answer hidden">
+Public Assembly is a use classification requiring special permits for spaces where 75+ people gather, such as theaters, restaurants, or event halls
+			</div></div><div class="faq-item"><div class="question"><span>Temporary Public Assembly</span><span>+</span></div><div class="answer hidden">
+Temporary Public Assembly is a short-term permit required for gatherings of 75+ people in spaces not already approved for public assembly, such as pop-ups, temporary events, or seasonal installations.
+			</div></div><div class="faq-item"><div class="question"><span>Post Amendment Approval</span><span>+</span></div><div class="answer hidden">
+A Post Amendment Approval is a DOB filing used to revise or update an already approved set of plans or permits. It’s typically required when changes are made to the scope, layout, or design after the initial approval. 
+			</div></div><div class="faq-item"><div class="question"><span>Tax Lien Sale</span><span>+</span></div><div class="answer hidden">
+Tax Lien Sale is a process where the city sells unpaid property tax debts to private investors who can then collect payments or initiate foreclosure.
+			</div></div><div class="faq-item"><div class="question"><span>CityPay Ticket</span><span>+</span></div><div class="answer hidden">
+CityPay is NYC’s online platform for paying various fines including DOB, FDNY, and ECB violations.
+			</div></div><div class="faq-item"><div class="question"><span>Docket Book</span><span>+</span></div><div class="answer hidden">
+A docket book is a historical record of building transactions, often used for legal and research purposes. Copies can be requested from the Department of Buildings (DOB) borough offices or through a Full Historic Information Request.
+			</div></div><div class="faq-item"><div class="question"><span>Energy Efficiency</span><span>+</span></div><div class="answer hidden">
+Energy efficiency is the measure of how effectively a building uses energy and is often regulated under NYC’s Local Law 97 and other sustainability laws. Energy efficiency ratings are meant to lower carbon emissions in buildings.
+			</div></div></div></div></div></div></div></div><div class="toast-manager" style="position: fixed; top: 20px; right: 20px; z-index: 9999;"><div class="toast-container"></div></div></div><script type="text/javascript">!function(e){function r(r){for(var n,i,l=r[0],f=r[1],a=r[2],c=0,s=[];c<l.length;c++)i=l[c],Object.prototype.hasOwnProperty.call(o,i)&&o[i]&&s.push(o[i][0]),o[i]=0;for(n in f)Object.prototype.hasOwnProperty.call(f,n)&&(e[n]=f[n]);for(p&&p(r);s.length;)s.shift()();return u.push.apply(u,a||[]),t()}function t(){for(var e,r=0;r<u.length;r++){for(var t=u[r],n=!0,l=1;l<t.length;l++){var f=t[l];0!==o[f]&&(n=!1)}n&&(u.splice(r--,1),e=i(i.s=t[0]))}return e}var n={},o={1:0},u=[];function i(r){if(n[r])return n[r].exports;var t=n[r]={i:r,l:!1,exports:{}};return e[r].call(t.exports,t,t.exports,i),t.l=!0,t.exports}i.m=e,i.c=n,i.d=function(e,r,t){i.o(e,r)||Object.defineProperty(e,r,{enumerable:!0,get:t})},i.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.t=function(e,r){if(1&r&&(e=i(e)),8&r)return e;if(4&r&&"object"==typeof e&&e&&e.__esModule)return e;var t=Object.create(null);if(i.r(t),Object.defineProperty(t,"default",{enumerable:!0,value:e}),2&r&&"string"!=typeof e)for(var n in e)i.d(t,n,function(r){return e[r]}.bind(null,n));return t},i.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return i.d(r,"a",r),r},i.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},i.p="/";var l=this["webpackJsonpviolerts-ui"]=this["webpackJsonpviolerts-ui"]||[],f=l.push.bind(l);l.push=r,l=l.slice();for(var a=0;a<l.length;a++)r(l[a]);var p=f;t()}([])</script><script src="/static/js/2.cf7cdad4.chunk.js" type="text/javascript"></script><script src="/static/js/main.de821d64.chunk.js" type="text/javascript"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"d2fcf7b4fc3f454b80eda036736c17f4","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script><script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyBBqQ6GSDSaPtXXR0ksIIQCCmma48UY8Lw&amp;callback=__REACT_GOOGLE_AUTOCOMPLETE_CALLBACK__"></script><div class="pac-container pac-logo hdpi" style="display: none;"></div></body></html>

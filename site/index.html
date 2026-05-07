@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Violerts — The NYC Property Compliance Dossier</title>
+<meta name="description" content="Real-time NYC property compliance monitoring. Violations, complaints, and work alerts across DOB, HPD, FDNY, NYC DOT, and NY State databases." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container" style="display:flex;align-items:center;gap:32px;width:100%;">
+    <a href="index.html" class="brand-block">
+      <span class="v">Violerts.</span>
+    </a>
+    <nav class="nav-links">
+      <a href="backend-search.html">Search</a>
+      <a href="faq.html">FAQ</a>
+      <a href="#pricing">Pricing</a>
+      <button class="theme-toggle" aria-label="Toggle theme">●</button>
+      <a href="sign-up.html" class="nav-cta">Sign up</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-label="Hero">
+  <div class="container">
+    <div class="hero-grid" aria-label="Hero / Layout">
+      <div>
+        <div class="kicker">NYC property compliance, in real time</div>
+        <h1 class="headline">Every violation, <em>read</em> before<br/>it ruins your week.</h1>
+        <p class="dek">
+          Violerts watches NYC's fourteen agency databases &mdash; DOB, HPD, FDNY, DOT, OATH and the rest &mdash; and emails you the moment a new violation, complaint, or work order touches your property. No more midnight portal-refreshing.
+        </p>
+        <form class="search-shell" id="heroSearch" autocomplete="off">
+          <span class="label">Address</span>
+          <input type="text" placeholder="660 Madison Ave, New York, NY 10065" />
+          <button type="submit">Pull file</button>
+        </form>
+        <div class="hero-actions">
+          <a class="btn-cta primary" href="sign-up.html">Get started free &rarr;</a>
+          <a class="btn-cta secondary" href="#pricing">See pricing</a>
+        </div>
+        <div class="borough-row">
+          <span>Manhattan</span>
+          <span>Bronx</span>
+          <span>Brooklyn</span>
+          <span>Queens</span>
+          <span>Staten Island</span>
+        </div>
+        <p class="byline"><b>14</b> agencies &nbsp;&middot;&nbsp; <b>5</b> boroughs &nbsp;&middot;&nbsp; alerts within <b>4 minutes</b> &nbsp;&middot;&nbsp; free for up to 5 properties</p>
+      </div>
+
+      <aside class="dossier" data-reveal aria-label="Hero / Dossier card">
+        <dl>
+          <dt>BIN</dt>             <dd>1 037 442</dd>
+          <dt>BBL</dt>             <dd>1-01376-0042</dd>
+          <dt>Block</dt>           <dd>1376 / Lot 42</dd>
+          <dt>Class</dt>           <dd>O4 — Office</dd>
+          <dt>FAR</dt>             <dd>14.4 / 15.0</dd>
+        </dl>
+        <hr>
+        <dl>
+          <dt>Active</dt>          <dd><b>3 OPEN VIOLATIONS</b></dd>
+          <dt>DOB</dt>             <dd>1 hazardous · resolved by 06/02</dd>
+          <dt>HPD</dt>              <dd>Class B — heat &amp; hot water</dd>
+          <dt>FDNY</dt>             <dd>Annual inspection due 09/14</dd>
+        </dl>
+        <hr>
+        <dl>
+          <dt>Last filed</dt>      <dd>14m ago</dd>
+          <dt>Next sweep</dt>      <dd>03:18 EDT</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span><i class="dot"></i> NEW DOB VIOL · 215 W 38 ST · CLASS A · 03:11</span>
+    <span><i class="dot green"></i> RESOLVED · HPD · 740 PARK AVE · 02:58</span>
+    <span><i class="dot blue"></i> WORK PERMIT FILED · 1 WORLD TR CTR · 02:53</span>
+    <span><i class="dot red"></i> FDNY HAZ · 88 FRANKLIN ST · 02:41</span>
+    <span><i class="dot"></i> DOT SIDEWALK NOTICE · BROOKLYN · 02:34</span>
+    <span><i class="dot green"></i> COMPLAINT CLOSED · 200 W 26 ST · 02:22</span>
+    <span><i class="dot blue"></i> ACRIS DEED RECORDED · 1372 BWAY · 02:15</span>
+    <span><i class="dot"></i> OATH HEARING · QUEENS · 02:08</span>
+    <!-- duplicate for seamless loop -->
+    <span><i class="dot"></i> NEW DOB VIOL · 215 W 38 ST · CLASS A · 03:11</span>
+    <span><i class="dot green"></i> RESOLVED · HPD · 740 PARK AVE · 02:58</span>
+    <span><i class="dot blue"></i> WORK PERMIT FILED · 1 WORLD TR CTR · 02:53</span>
+    <span><i class="dot red"></i> FDNY HAZ · 88 FRANKLIN ST · 02:41</span>
+    <span><i class="dot"></i> DOT SIDEWALK NOTICE · BROOKLYN · 02:34</span>
+    <span><i class="dot green"></i> COMPLAINT CLOSED · 200 W 26 ST · 02:22</span>
+    <span><i class="dot blue"></i> ACRIS DEED RECORDED · 1372 BWAY · 02:15</span>
+    <span><i class="dot"></i> OATH HEARING · QUEENS · 02:08</span>
+  </div>
+</div>
+
+<section aria-label="Coverage">
+  <div class="container">
+    <div class="rubric" data-reveal>
+      <span class="num">01</span>
+      <div>
+        <div class="label">Coverage / The agencies that watch your building</div>
+        <h2>One dossier for every clipboard the city carries.</h2>
+      </div>
+      <div class="meta">DOB · HPD · FDNY<br/>DOT · NY State</div>
+    </div>
+
+    <div class="coverage">
+      <article class="col" data-reveal>
+        <div class="col-num">§ 01.A</div>
+        <h3>Customized notifications, the moment a record drops.</h3>
+        <p>Subscribe a property and the inbox alert lands the second a new violation is issued. <em>No more missed deadlines.</em> No more scrambling for context.</p>
+      </article>
+      <article class="col" data-reveal data-delay="1">
+        <div class="col-num">§ 01.B</div>
+        <h3>Deep records, surfaced in one read.</h3>
+        <p>Violerts combs public databases and historical filings to deliver a comprehensive background on any address — every permit, every complaint, every CO — in one dashboard.</p>
+      </article>
+      <article class="col" data-reveal data-delay="2">
+        <div class="col-num">§ 01.C</div>
+        <h3>Self-service tools to <em>actually fix it.</em></h3>
+        <p>Resolve violations with step-by-step guidance. Manage registrations through user-friendly online forms. Less tab-juggling, more outcome.</p>
+      </article>
+    </div>
+
+    <div class="agencies" data-reveal>
+      <span class="stamp-chip">DOB</span>
+      <span class="stamp-chip">HPD</span>
+      <span class="stamp-chip">FDNY</span>
+      <span class="stamp-chip">NYC DOT</span>
+      <span class="stamp-chip">NY State</span>
+      <span class="stamp-chip">OATH</span>
+      <span class="stamp-chip">DCP</span>
+      <span class="stamp-chip">DCA</span>
+      <span class="stamp-chip">ACRIS</span>
+      <span class="stamp-chip">LPC</span>
+      <span class="stamp-chip">OER</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Compliance band">
+  <div class="container band-inner">
+    <div data-reveal>
+      <div class="kicker" style="color:var(--orange)">Editorial · Compliance</div>
+      <h2>Stay compliant — <i>without the spreadsheet.</i></h2>
+      <p>Violerts identifies violations the moment they hit any NYC agency database, sources the underlying records, and lays out the resolution path. Achieving and maintaining compliance has never been less manual.</p>
+      <a class="cta" href="sign-up.html">Begin filing — free →</a>
+    </div>
+    <div data-reveal data-delay="1">
+      <div class="giant-num">14
+        <small>NYC agencies, one feed</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" aria-label="Pricing">
+  <div class="container">
+    <div class="rubric" data-reveal>
+      <span class="num">02</span>
+      <div>
+        <div class="label">Pricing / Property-first, no hidden fees</div>
+        <h2>Pick the desk that fits your portfolio.</h2>
+      </div>
+      <div class="meta">Monthly · Yearly<br/>save 10% on annual</div>
+    </div>
+
+    <div class="pricing-toggle" role="group" data-reveal>
+      <button data-period="monthly" class="active">Monthly</button>
+      <button data-period="yearly">Yearly <span class="save-tag">−10%</span></button>
+    </div>
+
+    <div class="price-grid">
+      <div class="plan" data-reveal data-monthly="$0" data-yearly="$0">
+        <h4>Free · Owner</h4>
+        <div class="amount">$0<small>/month</small></div>
+        <p class="who">For individual owners and small landlords.</p>
+        <ul>
+          <li>Up to 5 properties</li>
+          <li>2,000 email alerts / month</li>
+          <li>Property reports</li>
+          <li>Portfolio support</li>
+          <li>1 seat</li>
+        </ul>
+        <a class="btn-plan" href="sign-up.html">Select →</a>
+      </div>
+
+      <div class="plan" data-reveal data-delay="1" data-monthly="$75" data-yearly="$67">
+        <h4>Starter</h4>
+        <div class="amount">$75<small>/month</small></div>
+        <p class="who">For small property managers cutting their teeth.</p>
+        <ul>
+          <li>Up to 15 properties</li>
+          <li>70,000 alerts / month</li>
+          <li>1 property report</li>
+          <li>Email support</li>
+          <li>5 seats</li>
+        </ul>
+        <a class="btn-plan" href="sign-up.html">Select →</a>
+      </div>
+
+      <div class="plan featured" data-reveal data-delay="2" data-monthly="$120" data-yearly="$108">
+        <h4>Pro</h4>
+        <div class="amount">$120<small>/month</small></div>
+        <p class="who">For mid-size managers and developers running real volume.</p>
+        <ul>
+          <li>Up to 30 properties</li>
+          <li>Unlimited alerts</li>
+          <li>2 property reports</li>
+          <li>Call &amp; email support</li>
+          <li>10 seats</li>
+        </ul>
+        <a class="btn-plan" href="sign-up.html">Select →</a>
+      </div>
+
+      <div class="plan" data-reveal data-delay="2" data-monthly="$199" data-yearly="$179">
+        <h4>Business</h4>
+        <div class="amount">$199<small>/month</small></div>
+        <p class="who">For large portfolios and regional firms.</p>
+        <ul>
+          <li>Up to 50 properties</li>
+          <li>Unlimited alerts</li>
+          <li>Unlimited reports</li>
+          <li>Call &amp; email support</li>
+          <li>Unlimited seats</li>
+        </ul>
+        <a class="btn-plan" href="sign-up.html">Select →</a>
+      </div>
+
+      <div class="plan" data-reveal data-delay="3" data-monthly="Custom" data-yearly="Custom">
+        <h4>Enterprise</h4>
+        <div class="amount">Custom<small>pricing</small></div>
+        <p class="who">For institutions and nationwide operators.</p>
+        <ul>
+          <li>Custom property count</li>
+          <li>Unlimited alerts</li>
+          <li>Unlimited reports</li>
+          <li>Dedicated portfolio manager</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn-plan" href="mailto:admin@violerts.com">Quote →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-label="FAQ" style="background: var(--paper-2); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);">
+  <div class="container">
+    <div class="rubric" data-reveal>
+      <span class="num">03</span>
+      <div>
+        <div class="label">FAQ / On the record</div>
+        <h2>Questions, on the record.</h2>
+      </div>
+      <div class="meta">See full <a href="faq.html" style="color:var(--orange)">reference desk →</a></div>
+    </div>
+
+    <div class="faq">
+      <div data-reveal>
+        <p style="font-family: var(--display); font-style: italic; font-size: 22px; line-height: 1.4; color: var(--ink); max-width: 26ch;">
+          “The point is to take the surprise out of compliance. The records were always there — we just made them easier to read.”
+        </p>
+        <p style="font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-3); margin-top: 18px;">— from the desk of Violerts</p>
+      </div>
+      <div data-reveal data-delay="1">
+        <details class="qa" open>
+          <summary><span>What is Violerts?</span><span class="marker"></span></summary>
+          <div class="answer">A property compliance monitoring tool that delivers real-time alerts on complaints, violations, and work applications related to your property — plus detailed property reports.</div>
+        </details>
+        <details class="qa">
+          <summary><span>What types of alerts will I receive?</span><span class="marker"></span></summary>
+          <div class="answer">Real-time emails the moment Violerts detects new violations, complaints, or work in your portfolio.</div>
+        </details>
+        <details class="qa">
+          <summary><span>Can I track changes to my property?</span><span class="marker"></span></summary>
+          <div class="answer">Yes — sign up for notifications and you'll be pinged when anything in violations, complaints, or work orders changes.</div>
+        </details>
+        <details class="qa">
+          <summary><span>Where does the data come from?</span><span class="marker"></span></summary>
+          <div class="answer">Directly from official NYC agencies — DOB, HPD, FDNY, NYC DOT — plus NY State databases.</div>
+        </details>
+        <details class="qa">
+          <summary><span>Which areas are covered?</span><span class="marker"></span></summary>
+          <div class="answer">All five boroughs: Manhattan, Bronx, Brooklyn, Queens, and Staten Island.</div>
+        </details>
+        <p style="margin-top:24px;font-family: var(--mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;"><a href="faq.html">View all questions &amp; the dashboard glossary →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot">
+        <a href="index.html" class="brand-block"><span class="v" style="font-size:38px;">Violerts.</span></a>
+        <p style="margin-top:14px;max-width:36ch;">PropTech for effortless NYC property compliance. Real-time alerts, deep records, every agency, one dossier.</p>
+        <p style="margin-top:14px;font-family:var(--mono);font-size:12.5px;color:var(--ink-3);">130 W 37 St, Ground Floor<br>New York, NY 10018</p>
+      </div>
+      <div class="foot">
+        <h5>Product</h5>
+        <a href="index.html">Home</a>
+        <a href="backend-search.html">Backend Search</a>
+        <a href="faq.html">FAQ &amp; Glossary</a>
+        <a href="sign-up.html">Create Account</a>
+      </div>
+      <div class="foot">
+        <h5>Legal</h5>
+        <a href="use-policy.html">Acceptable Use Policy</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+      <div class="foot">
+        <h5>Contact</h5>
+        <a href="tel:12124016011">1-212-401-6011</a>
+        <a href="mailto:admin@violerts.com">admin@violerts.com</a>
+      </div>
+    </div>
+
+    <div class="colophon-mark">— Violerts <i>est. 2026</i></div>
+
+    <div class="foot-bottom" style="margin-top:18px;">
+      <div>© 2026 Violerts — AZARK · All rights reserved</div>
+      <div>Set in Fraunces &amp; IBM Plex · Issue 38</div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

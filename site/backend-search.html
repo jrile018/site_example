@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Backend Search — Violerts</title>
+<meta name="description" content="Unified search across DOB, HPD, OATH, DCA, DCP, and other NYC property records." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container" style="display:flex;align-items:center;gap:32px;width:100%;">
+    <a href="index.html" class="brand-block"><span class="v">Violerts.</span></a>
+    <nav class="nav-links">
+      <a href="backend-search.html">Search</a>
+      <a href="faq.html">FAQ</a>
+      <a href="index.html#pricing">Pricing</a>
+      <button class="theme-toggle" aria-label="Toggle theme">●</button>
+      <a href="sign-up.html" class="nav-cta">Sign up</a>
+    </nav>
+  </div>
+</header>
+
+<section class="search-page">
+  <div class="container">
+    <div class="kicker">Backend Desk · § 02</div>
+    <h1 class="headline" style="font-size: clamp(48px, 7vw, 96px); margin-bottom: 14px;">Explore. Verify. <em>Stay compliant.</em></h1>
+    <p class="dek" style="max-width: 60ch;">Unified access to DOB, HPD, OATH, and the rest of NYC's property records — searchable, exportable, in one place.</p>
+
+    <div class="search-grid">
+      <aside class="dataset-list">
+        <h5>Datasets · 16</h5>
+        <button class="dataset-item active">Approvals</button>
+        <button class="dataset-item">Certificates of Occupancy</button>
+        <button class="dataset-item">DOB NOW BUILD — Elevator Device Details</button>
+        <button class="dataset-item">DOB NOW BUILD — Elevator Permit Applications</button>
+        <button class="dataset-item">DOB NOW Build — Job Application Filings</button>
+        <button class="dataset-item">DOB NOW Electrical Permit Applications</button>
+        <button class="dataset-item">DOB NOW Electrical Permit Details</button>
+        <button class="dataset-item">DOB NOW Facades</button>
+        <button class="dataset-item">DOB NOW Safety — Boilers</button>
+        <button class="dataset-item">Permit Issuances</button>
+        <button class="dataset-item">DOB Sign Applications</button>
+        <button class="dataset-item">DOB Job Applications</button>
+        <button class="dataset-item">Standards Application Statuses</button>
+        <button class="dataset-item">DCA Sidewalk Licenses</button>
+        <button class="dataset-item">DCP Zoning</button>
+        <button class="dataset-item">Violations</button>
+      </aside>
+
+      <div class="search-panel">
+        <h2>Approvals</h2>
+        <p class="kicker-line">Select a dataset · enter address, BIN, BBL, or keyword</p>
+        <form id="dsSearch" class="input-row" autocomplete="off">
+          <input type="text" placeholder="QUERY ▸ 660 Madison Ave" />
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="feature-row">
+          <div>
+            <div class="head">Advanced</div>
+            <div class="body">Filter across datasets at once — date, status, agency, BIN.</div>
+          </div>
+          <div>
+            <div class="head">Verified</div>
+            <div class="body">Records pulled directly from official NYC agencies.</div>
+          </div>
+          <div>
+            <div class="head">Export</div>
+            <div class="body">Download to Excel for analysis or audit trails.</div>
+          </div>
+        </div>
+
+        <div class="results">↑ Enter a search term above to query the selected dataset.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot">
+        <a href="index.html" class="brand-block"><span class="v" style="font-size:38px;">Violerts.</span></a>
+        <p style="margin-top:14px;max-width:36ch;">PropTech for effortless NYC property compliance.</p>
+      </div>
+      <div class="foot"><h5>Product</h5><a href="index.html">Home</a><a href="backend-search.html">Backend Search</a><a href="faq.html">FAQ</a><a href="sign-up.html">Create Account</a></div>
+      <div class="foot"><h5>Legal</h5><a href="use-policy.html">Acceptable Use Policy</a><a href="disclaimer.html">Disclaimer</a></div>
+      <div class="foot"><h5>Contact</h5><a href="tel:12124016011">1-212-401-6011</a><a href="mailto:admin@violerts.com">admin@violerts.com</a></div>
+    </div>
+    <div class="foot-bottom"><div>© 2026 Violerts — AZARK</div><div>Set in Fraunces &amp; IBM Plex</div></div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

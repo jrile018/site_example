@@ -1,0 +1,278 @@
+<html lang="en" class="backend-search-active" style="overflow: auto; height: auto;"><head><style>.pac-container{background-color:#fff;position:absolute!important;z-index:1000;border-radius:2px;border-top:1px solid #d9d9d9;font-family:Arial,sans-serif;-webkit-box-shadow:0 2px 6px rgba(0,0,0,.3);box-shadow:0 2px 6px rgba(0,0,0,.3);-webkit-box-sizing:border-box;box-sizing:border-box;overflow:hidden}.pac-logo:after{content:"";padding:1px 1px 1px 0;height:18px;-webkit-box-sizing:border-box;box-sizing:border-box;text-align:right;display:block;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3.png);background-position:100%;background-repeat:no-repeat;-webkit-background-size:120px 14px;background-size:120px 14px}.hdpi.pac-logo:after{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3_hdpi.png)}.pac-item{cursor:default;padding:0 4px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;line-height:30px;text-align:left;border-top:1px solid #e6e6e6;font-size:11px;color:#515151}.pac-item:hover{background-color:#fafafa}.pac-item-selected,.pac-item-selected:hover{background-color:#ebf2fe}.pac-matched{font-weight:700}.pac-item-query{font-size:13px;padding-right:3px;color:#000}.pac-icon{width:15px;height:20px;margin-right:7px;margin-top:6px;display:inline-block;vertical-align:top;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons.png);-webkit-background-size:34px 34px;background-size:34px}.hdpi .pac-icon{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons_hdpi.png)}.pac-icon-search{background-position:-1px -1px}.pac-item-selected .pac-icon-search{background-position:-18px -1px}.pac-icon-marker{background-position:-1px -161px}.pac-item-selected .pac-icon-marker{background-position:-18px -161px}.pac-placeholder{color:gray}sentinel{}
+</style><meta charset="utf-8"><link rel="icon" href="/favicon.png"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><meta name="theme-color" content="#eff2f5"><meta name="description" content="Violerts"><link rel="apple-touch-icon" href="/icon-512.png"><link rel="manifest" href="/manifest.json"><title>Backend Search | Violerts</title><link href="/static/css/2.cf66c327.chunk.css" rel="stylesheet"><link href="/static/css/main.1df69ecb.chunk.css" rel="stylesheet"><style data-react-tooltip="true">.__react_component_tooltip {
+  border-radius: 3px;
+  display: inline-block;
+  font-size: 13px;
+  left: -999em;
+  opacity: 0;
+  position: fixed;
+  pointer-events: none;
+  transition: opacity 0.3s ease-out;
+  top: -999em;
+  visibility: hidden;
+  z-index: 999;
+}
+.__react_component_tooltip.allow_hover, .__react_component_tooltip.allow_click {
+  pointer-events: auto;
+}
+.__react_component_tooltip::before, .__react_component_tooltip::after {
+  content: "";
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+.__react_component_tooltip.show {
+  opacity: 0.9;
+  margin-top: 0;
+  margin-left: 0;
+  visibility: visible;
+}
+.__react_component_tooltip.place-top::before {
+  bottom: 0;
+  left: 50%;
+  margin-left: -11px;
+}
+.__react_component_tooltip.place-bottom::before {
+  top: 0;
+  left: 50%;
+  margin-left: -11px;
+}
+.__react_component_tooltip.place-left::before {
+  right: 0;
+  top: 50%;
+  margin-top: -9px;
+}
+.__react_component_tooltip.place-right::before {
+  left: 0;
+  top: 50%;
+  margin-top: -9px;
+}
+.__react_component_tooltip .multi-line {
+  display: block;
+  padding: 2px 0;
+  text-align: center;
+}</style><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/common.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/util.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/controls.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/places_impl.js"></script></head><body class="dark-mode backend-search-active" style="overflow: auto; height: auto;"><noscript>You need to enable JavaScript to run this app.</noscript><div id="root" class="backend-search-active" style="height: auto; overflow: visible;"><div class="app backend-search-active" style="height: auto; overflow: visible;"><nav class="navbar navbar-dark top-nav app-header"><div class="container-fluid"><div><span class="navbar-brand svg-logo-wrapper"><a href="/"><img src="/violerts-logo-3-white.png" class="logo logo-beta" alt="violerts"></a></span><span class="contact-icon-wrapper"><span data-for="2" data-tip="1-212-401-6011" data-place="bottom" data-effect="solid" currentitem="false"><a href="tel:12124016011"><i class="bi bi-telephone"></i></a><div class="__react_component_tooltip t5ec60acc-fda9-4e96-97c8-d1d5f2937f08 place-top type-dark" id="2" data-id="tooltip"><style aria-hidden="true">
+  	.t5ec60acc-fda9-4e96-97c8-d1d5f2937f08 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-top {
+        margin-top: -10px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-bottom {
+        margin-top: 10px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-left {
+        margin-left: -10px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-right {
+        margin-left: 10px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t5ec60acc-fda9-4e96-97c8-d1d5f2937f08.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span><span class="contact-icon-wrapper"><span data-for="3" data-tip="admin@violerts.com" data-place="bottom" data-effect="solid" currentitem="false"><a href="mailto:admin@violerts.com"><i class="bi bi-envelope"></i></a><div class="__react_component_tooltip t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e place-top type-dark" id="3" data-id="tooltip"><style aria-hidden="true">
+  	.t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-top {
+        margin-top: -10px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-bottom {
+        margin-top: 10px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-left {
+        margin-left: -10px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-right {
+        margin-left: 10px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t77d9dfb9-4dc2-4b37-8daa-35e46a09fe6e.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></div><span class="app-header-right"><div class="app-header-desktop-search"><div class="google-address-search"><input type="text" class="form-control pac-target-input" placeholder="Address" autocomplete="new-password"></div><div class="block-and-lot-search"><div class="input-group block-and-lot"><input type="text" class="form-control block-input" placeholder="Block" value=""><input type="text" class="form-control lot-input" placeholder="Lot" value=""><select class="form-select borough-select" placeholder="Borough"><option value="1">Manhattan</option><option value="2">Bronx</option><option value="3">Brooklyn</option><option value="4">Queens</option><option value="5">Staten Island</option></select><button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button></div></div></div><span class="cart-link-wrapper"><a class="cart-link" href="/cart"><i class="bi bi-cart3"></i></a></span><div class="account-dropdown"><div class="vio-dropdown-container "><button class="vio-dropdown-button btn btn-primary  no-text"><span class="vio-dropdown-button-icon"><i class="bi bi-person-circle"></i></span><span></span></button></div></div></span></div></nav><div class="backend-search-page"><div class="backend-search-hero"><div class="backend-search-hero-content"><h1 class="backend-search-hero-title">Explore. Verify. Stay Compliant.</h1><p class="backend-search-hero-subtitle">Bringing NYC property compliance into focus. Unified access to DOB, HPD, OATH, and other NYC records.</p></div></div><div class="backend-search-content"><div class="backend-search-container desktop"><div class="backend-search-sidebar"><div class="data-set-select"><h2>Select Data Set</h2><div class="data-set-search-wrapper"><div class="data-set-search-input-wrapper"><svg width="16" height="16" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" class="data-set-search-icon"><path d="M7.5 13.5C10.8137 13.5 13.5 10.8137 13.5 7.5C13.5 4.18629 10.8137 1.5 7.5 1.5C4.18629 1.5 1.5 4.18629 1.5 7.5C1.5 10.8137 4.18629 13.5 7.5 13.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14.5 14.5L11.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg><input type="text" class="form-control data-set-search-input" placeholder="Search datasets..." value=""></div></div><div class="data-set-options-desktop"><div><div class="vio-collapse-container"><div class="vio-collapse-header"><button class="vio-collapse-button btn btn-hyperlink"><span class="vio-collapse-button-text">Approvals</span><span class="vio-collapse-button-icon"><i class="bi bi-chevron-down"></i></span></button></div><div class="vio-collapse-body"><div><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobCos"><span class="label-text">Certificates of Occupancy</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowBuildElevatorDeviceDetails"><span class="label-text">DOB NOW BUILD Elevator Device Details</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowBuildElevatorPermitApplications"><span class="label-text">DOB NOW BUILD Elevator Permit Applications</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowBuildJobApplicationFilings"><span class="label-text">DOB NOW Build Job Application Filings</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowElectricalPermitApplications"><span class="label-text">DOB NOW Electrical Permit Applications</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowElectricalPermitDetails"><span class="label-text">DOB NOW Electrical Permit Details</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowFacades"><span class="label-text">DOB NOW Facades</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobNowSafetyBoilers"><span class="label-text">DOB NOW Safety Boilers</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobPermitIssuances"><span class="label-text">Permit Issuances</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dobSignApplications"><span class="label-text">DOB Sign Applications</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="jobApplications"><span class="label-text">DOB Job Applications</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="standardsApplicationsStatuses"><span class="label-text">Standards Application Statuses</span></label><label class="data-set-radio-option is-selected"><input type="radio" name="dataSet" value="dcaSidewalkLicenses" checked><span class="label-text">DCA Sidewalk Licenses</span></label><label class="data-set-radio-option "><input type="radio" name="dataSet" value="dcpZoning"><span class="label-text">DCP Zoning</span></label></div></div></div></div><div><div class="vio-collapse-container"><div class="vio-collapse-header"><button class="vio-collapse-button btn btn-hyperlink"><span class="vio-collapse-button-text">Violations</span><span class="vio-collapse-button-icon"><i class="bi bi-chevron-right"></i></span></button></div></div></div></div></div></div><div class="backend-search-main"><div class="backend-search-card"><div class="backend-search-card-header"><h2>Search Records</h2><p>Select a dataset and enter your search term to find records</p></div><div class="backend-search-card-body"><div class="backend-search-controls"><div class="input-group search-input-group"><div class="search-icon-wrapper"><svg width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 17C13.4183 17 17 13.4183 17 9C17 4.58172 13.4183 1 9 1C4.58172 1 1 4.58172 1 9C1 13.4183 4.58172 17 9 17Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M19 19L14.65 14.65" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><input type="text" class="form-control search-input" placeholder="Search DCA Sidewalk Licenses..." value=""><button class="btn btn-primary search-button" disabled><svg width="16" height="16" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.5 13.5C10.8137 13.5 13.5 10.8137 13.5 7.5C13.5 4.18629 10.8137 1.5 7.5 1.5C4.18629 1.5 1.5 4.18629 1.5 7.5C1.5 10.8137 4.18629 13.5 7.5 13.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M14.5 14.5L11.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>Search</button></div></div><div class="backend-search-export"></div></div></div><div class="backend-search-results"></div></div></div><div class="backend-search-features"><div class="backend-search-feature-card"><div class="backend-search-feature-icon"><svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><h3>Advanced Search</h3><p>Search across multiple NYC datasets with powerful filtering options</p></div><div class="backend-search-feature-card"><div class="backend-search-feature-icon"><svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><h3>Verified Data</h3><p>Access verified records from official NYC agencies and departments</p></div><div class="backend-search-feature-card"><div class="backend-search-feature-icon"><svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></div><h3>Export Results</h3><p>Download search results in Excel format for further analysis</p></div></div></div></div></div><div class="toast-manager" style="position: fixed; top: 20px; right: 20px; z-index: 9999;"><div class="toast-container"></div></div></div><script type="text/javascript">!function(e){function r(r){for(var n,i,l=r[0],f=r[1],a=r[2],c=0,s=[];c<l.length;c++)i=l[c],Object.prototype.hasOwnProperty.call(o,i)&&o[i]&&s.push(o[i][0]),o[i]=0;for(n in f)Object.prototype.hasOwnProperty.call(f,n)&&(e[n]=f[n]);for(p&&p(r);s.length;)s.shift()();return u.push.apply(u,a||[]),t()}function t(){for(var e,r=0;r<u.length;r++){for(var t=u[r],n=!0,l=1;l<t.length;l++){var f=t[l];0!==o[f]&&(n=!1)}n&&(u.splice(r--,1),e=i(i.s=t[0]))}return e}var n={},o={1:0},u=[];function i(r){if(n[r])return n[r].exports;var t=n[r]={i:r,l:!1,exports:{}};return e[r].call(t.exports,t,t.exports,i),t.l=!0,t.exports}i.m=e,i.c=n,i.d=function(e,r,t){i.o(e,r)||Object.defineProperty(e,r,{enumerable:!0,get:t})},i.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.t=function(e,r){if(1&r&&(e=i(e)),8&r)return e;if(4&r&&"object"==typeof e&&e&&e.__esModule)return e;var t=Object.create(null);if(i.r(t),Object.defineProperty(t,"default",{enumerable:!0,value:e}),2&r&&"string"!=typeof e)for(var n in e)i.d(t,n,function(r){return e[r]}.bind(null,n));return t},i.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return i.d(r,"a",r),r},i.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},i.p="/";var l=this["webpackJsonpviolerts-ui"]=this["webpackJsonpviolerts-ui"]||[],f=l.push.bind(l);l.push=r,l=l.slice();for(var a=0;a<l.length;a++)r(l[a]);var p=f;t()}([])</script><script src="/static/js/2.cf7cdad4.chunk.js" type="text/javascript"></script><script src="/static/js/main.de821d64.chunk.js" type="text/javascript"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"d2fcf7b4fc3f454b80eda036736c17f4","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script><script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyBBqQ6GSDSaPtXXR0ksIIQCCmma48UY8Lw&amp;callback=__REACT_GOOGLE_AUTOCOMPLETE_CALLBACK__"></script><div class="pac-container pac-logo hdpi" style="display: none;"></div></body></html>

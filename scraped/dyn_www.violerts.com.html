@@ -1,0 +1,1287 @@
+<html lang="en"><head><style>.pac-container{background-color:#fff;position:absolute!important;z-index:1000;border-radius:2px;border-top:1px solid #d9d9d9;font-family:Arial,sans-serif;-webkit-box-shadow:0 2px 6px rgba(0,0,0,.3);box-shadow:0 2px 6px rgba(0,0,0,.3);-webkit-box-sizing:border-box;box-sizing:border-box;overflow:hidden}.pac-logo:after{content:"";padding:1px 1px 1px 0;height:18px;-webkit-box-sizing:border-box;box-sizing:border-box;text-align:right;display:block;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3.png);background-position:100%;background-repeat:no-repeat;-webkit-background-size:120px 14px;background-size:120px 14px}.hdpi.pac-logo:after{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3_hdpi.png)}.pac-item{cursor:default;padding:0 4px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;line-height:30px;text-align:left;border-top:1px solid #e6e6e6;font-size:11px;color:#515151}.pac-item:hover{background-color:#fafafa}.pac-item-selected,.pac-item-selected:hover{background-color:#ebf2fe}.pac-matched{font-weight:700}.pac-item-query{font-size:13px;padding-right:3px;color:#000}.pac-icon{width:15px;height:20px;margin-right:7px;margin-top:6px;display:inline-block;vertical-align:top;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons.png);-webkit-background-size:34px 34px;background-size:34px}.hdpi .pac-icon{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons_hdpi.png)}.pac-icon-search{background-position:-1px -1px}.pac-item-selected .pac-icon-search{background-position:-18px -1px}.pac-icon-marker{background-position:-1px -161px}.pac-item-selected .pac-icon-marker{background-position:-18px -161px}.pac-placeholder{color:gray}sentinel{}
+</style><style>.pac-container{background-color:#fff;position:absolute!important;z-index:1000;border-radius:2px;border-top:1px solid #d9d9d9;font-family:Arial,sans-serif;-webkit-box-shadow:0 2px 6px rgba(0,0,0,.3);box-shadow:0 2px 6px rgba(0,0,0,.3);-webkit-box-sizing:border-box;box-sizing:border-box;overflow:hidden}.pac-logo:after{content:"";padding:1px 1px 1px 0;height:18px;-webkit-box-sizing:border-box;box-sizing:border-box;text-align:right;display:block;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3.png);background-position:100%;background-repeat:no-repeat;-webkit-background-size:120px 14px;background-size:120px 14px}.hdpi.pac-logo:after{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/powered-by-google-on-white3_hdpi.png)}.pac-item{cursor:default;padding:0 4px;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;line-height:30px;text-align:left;border-top:1px solid #e6e6e6;font-size:11px;color:#515151}.pac-item:hover{background-color:#fafafa}.pac-item-selected,.pac-item-selected:hover{background-color:#ebf2fe}.pac-matched{font-weight:700}.pac-item-query{font-size:13px;padding-right:3px;color:#000}.pac-icon{width:15px;height:20px;margin-right:7px;margin-top:6px;display:inline-block;vertical-align:top;background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons.png);-webkit-background-size:34px 34px;background-size:34px}.hdpi .pac-icon{background-image:url(https://maps.gstatic.com/mapfiles/api-3/images/autocomplete-icons_hdpi.png)}.pac-icon-search{background-position:-1px -1px}.pac-item-selected .pac-icon-search{background-position:-18px -1px}.pac-icon-marker{background-position:-1px -161px}.pac-item-selected .pac-icon-marker{background-position:-18px -161px}.pac-placeholder{color:gray}sentinel{}
+</style><meta charset="utf-8"><link rel="icon" href="/favicon.png"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><meta name="theme-color" content="#eff2f5"><meta name="description" content="Violerts"><link rel="apple-touch-icon" href="/icon-512.png"><link rel="manifest" href="/manifest.json"><title>Violerts</title><link href="/static/css/2.cf66c327.chunk.css" rel="stylesheet"><link href="/static/css/main.1df69ecb.chunk.css" rel="stylesheet"><style data-react-tooltip="true">.__react_component_tooltip {
+  border-radius: 3px;
+  display: inline-block;
+  font-size: 13px;
+  left: -999em;
+  opacity: 0;
+  position: fixed;
+  pointer-events: none;
+  transition: opacity 0.3s ease-out;
+  top: -999em;
+  visibility: hidden;
+  z-index: 999;
+}
+.__react_component_tooltip.allow_hover, .__react_component_tooltip.allow_click {
+  pointer-events: auto;
+}
+.__react_component_tooltip::before, .__react_component_tooltip::after {
+  content: "";
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+.__react_component_tooltip.show {
+  opacity: 0.9;
+  margin-top: 0;
+  margin-left: 0;
+  visibility: visible;
+}
+.__react_component_tooltip.place-top::before {
+  bottom: 0;
+  left: 50%;
+  margin-left: -11px;
+}
+.__react_component_tooltip.place-bottom::before {
+  top: 0;
+  left: 50%;
+  margin-left: -11px;
+}
+.__react_component_tooltip.place-left::before {
+  right: 0;
+  top: 50%;
+  margin-top: -9px;
+}
+.__react_component_tooltip.place-right::before {
+  left: 0;
+  top: 50%;
+  margin-top: -9px;
+}
+.__react_component_tooltip .multi-line {
+  display: block;
+  padding: 2px 0;
+  text-align: center;
+}</style><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/common.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/util.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/controls.js"></script><script type="text/javascript" charset="UTF-8" src="https://maps.googleapis.com/maps-api-v3/api/js/64/12d/places_impl.js"></script></head><body class="dark-mode"><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"><div class="app"><nav class="navbar navbar-dark top-nav app-header"><div class="container-fluid"><div><span class="navbar-brand svg-logo-wrapper"><a href="/"><img src="/violerts-logo-3-white.png" class="logo logo-beta" alt="violerts"></a></span><span class="contact-icon-wrapper"><span data-for="15" data-tip="1-212-401-6011" data-place="bottom" data-effect="solid" currentitem="false"><a href="tel:12124016011"><i class="bi bi-telephone"></i></a><div class="__react_component_tooltip t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0 place-top type-dark" id="15" data-id="tooltip"><style aria-hidden="true">
+  	.t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-top {
+        margin-top: -10px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-bottom {
+        margin-top: 10px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-left {
+        margin-left: -10px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-right {
+        margin-left: 10px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t72dacc46-38d6-4ec6-964b-7b3ca05ad9e0.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span><span class="contact-icon-wrapper"><span data-for="16" data-tip="admin@violerts.com" data-place="bottom" data-effect="solid" currentitem="false"><a href="mailto:admin@violerts.com"><i class="bi bi-envelope"></i></a><div class="__react_component_tooltip tc53123d5-7090-4099-a0a7-197872a4d9ae place-top type-dark" id="16" data-id="tooltip"><style aria-hidden="true">
+  	.tc53123d5-7090-4099-a0a7-197872a4d9ae {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.tc53123d5-7090-4099-a0a7-197872a4d9ae.place-top {
+        margin-top: -10px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-bottom {
+        margin-top: 10px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-left {
+        margin-left: -10px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-right {
+        margin-left: 10px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .tc53123d5-7090-4099-a0a7-197872a4d9ae.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></div><span class="app-header-right"><div class="app-header-desktop-search"><div class="google-address-search"><input type="text" class="form-control pac-target-input" placeholder="Address" autocomplete="new-password"></div><div class="block-and-lot-search"><div class="input-group block-and-lot"><input type="text" class="form-control block-input" placeholder="Block" value=""><input type="text" class="form-control lot-input" placeholder="Lot" value=""><select class="form-select borough-select" placeholder="Borough"><option value="1">Manhattan</option><option value="2">Bronx</option><option value="3">Brooklyn</option><option value="4">Queens</option><option value="5">Staten Island</option></select><button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button></div></div></div><span class="cart-link-wrapper"><a class="cart-link" href="/cart"><i class="bi bi-cart3"></i></a></span><div class="account-dropdown"><div class="vio-dropdown-container "><button class="vio-dropdown-button btn btn-primary  no-text"><span class="vio-dropdown-button-icon"><i class="bi bi-person-circle"></i></span><span></span></button></div></div></span></div></nav><div class="landing-page"><div class="hero"><div class="hero-left"><div class="rd-landing-page-search"><img src="/violerts-logo-3-white.png" class="logo logo-beta" alt="violerts"><div class="tagline">Property compliance just got easier.</div><div class="address-search-wrapper"><div class="address-search"><div class="google-address-search"><input type="text" class="form-control pac-target-input" placeholder="Find an Address" autocomplete="new-password"></div><div class="block-and-lot-search"><div class="input-group block-and-lot"><input type="text" class="form-control block-input" placeholder="Block" value=""><input type="text" class="form-control lot-input" placeholder="Lot" value=""><select class="form-select borough-select" placeholder="Borough"><option value="1">Manhattan</option><option value="2">Bronx</option><option value="3">Brooklyn</option><option value="4">Queens</option><option value="5">Staten Island</option></select><button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button></div></div></div></div></div></div><div class="hero-right"><div class="hero-carousel"><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/hero-image-2.47f14c3a.png" alt="heroSearch" class="hero-img active-img" id="Search" draggable="false"></a><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/heroReports.33120eb4.png" alt="heroReports" class="hero-img" id="Reports" draggable="false"></a><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/heroAlerts.80377258.png" alt="heroAlerts" class="hero-img" id="Alerts" draggable="false"></a><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/heroCorrections.f113d18e.png" alt="heroCorrections" class="hero-img" id="Corrections" draggable="false"></a><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/heroBg.3ed1c8cb.png" alt="heroBg" class="hero-img" style="position: relative; opacity: 1; z-index: -1;"></a><div class="carousel-text"><p>PropTech for Effortless Property Compliance</p></div></div></div></div><div class="notificationAndSearch"><div class="nas-top"><div class="nas-content"><div class="title-container"><h1>Stay Informed</h1><img class="wifi" src="/violerts-monogram.png" alt="Wifi logo"></div><h3>With Customized Notifications</h3><p>Violerts scans official databases and notifies you the moment a new violation is issued for your property – No more missed deadlines or scrambling for information.</p></div><div class="nas-content"><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/alerts-image-1.09106dec.png" alt="Violerts Alerts"></a></div></div><div class="nas-top inverted"><div class="nas-content"><div class="title-container"><h1>Deep Records Search</h1><img class="wifi" src="/violerts-monogram.png" alt="Wifi logo"></div><h3>Access Property Records</h3><p>Violerts cuts through the noise by combing public databases and historical records to deliver a comprehensive background of your property, all in one dashboard.</p></div><div class="nas-content"><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/hero-search-2.5e9a00a3.png" alt="Violerts Dashboard"></a></div></div></div><div class="dataSources"><div class="ds-container"><div class="ds-container-left nas-top"><div class="nas-content"><div class="title-container"><h1>City Agencies</h1><img class="wifi" src="/violerts-monogram.png" alt="Wifi logo"></div><p>Violerts acts as your central nervous system for navigating the web of NYC agencies that oversee property management. Our comprehensive integration with agencies such as the DOB, HPD, FDNY, NYC DOT, and NY State databases allows you access to all relevant property data on a simplified and unified platform.</p></div></div><div class="ds-container-right"><div class="marquee-wrapper"><div class="slide-1"><div><img src="/static/media/DOB_Logo.6741740f.png" alt="DOB"></div><div><img src="data:image/png;base64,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VxZtzpw5tc7xyuups33q73//e2356iYjm5T/8xzg8uXLawWVr3/961mbcoLDPZO8Pu9ly5ZlbSqg+XLenlfVY+9E76O3RAW1RYsWZW26BtJBDMrHTp8+PdtGs2X5/ihA4YTwpL8uXl+fp7Qmu25uD7BNhvHpwleQSmk6Np+STdV9n+rOb1Q/9mjqebBixYqsTdPO+c26Z8+e2lR9hw8frrrR+fNiib7I/Avuqquuygp5CqTDHUx1rj2Q6Tj9OPzYdQ492HlxSzT6yXsoaORUGkx1vubOnZtto6kC/dos9RZoO37mA0AAgikABCCYAkCA0bXW6sAe/uhv1f/aQCNYduzYUY1EXjjRCBwvBpWmR1OeynNfPmqmRPv3Tu7Ki/lsSdrGBxB4528ZyrxpaTSSZknyXK4KMUeOHMnatm3b1nVfyif6TEkqqnketfQehztnWlrOutRWylf6eyxdT6XlYPycSqm4pPOYOhE55V6tXr26uuOOO7puRwGqBUqV1VJb1MWp/fj8lno9f81S8BnuG6T0evoC8S8Rbec9D0oFKH9PCjKlolrk3KRRdEx+XJGfUem8joQvkZGCn/kAEIBgCgAB+JmPk0IpB+i5vdJPYuWYR+MSG4hHMG2pkZCXalNuzEcsiRddRqOh/oxO1vxoCV+5ABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABCAYAoAAQimABBgbIWO/v7+avXq1RUApB555JFG242pTg4Pf/S3qgKAIcLPfAAIQDAFgAAEUwAIQDAFgAAEUwAIQDAFgAAEUwAIQDAFgAD/B3GkugAbP5KuAAAAAElFTkSuQmCC" alt="DOBNow"></div><div><img src="/static/media/LPC_Logo.69c7d386.png" alt="LPC"></div><div><img src="/static/media/311_Logo.3a5646cb.png" alt="NYC311"></div></div><div class="slide-2"><div><img src="/static/media/NYS_Logo.750cd181.png" alt="NYS"></div><div><img src="/static/media/HPD_Logo.dc69d9ef.png" alt="HPD"></div><div><img src="/static/media/FDNY_Logo.0f9e4cda.png" alt="FDNY"></div><div><img src="/static/media/OSHA_Logo.211b86fd.png" alt="OSHA"></div></div><div class="slide-3"><div><img src="/static/media/DOF_Logo.2bf1925c.png" alt="DOF"></div><div><img src="/static/media/EP_Logo.551417b8.png" alt="EP"></div><div><img src="/static/media/DDC_Logo.06fff892.png" alt="DDC"></div><div><img src="/static/media/DOR_Logo.ab5fedc2.png" alt="DOR"></div></div></div></div></div></div><div class="notificationAndSearch"><div class="nas-top inverted" style="display: none;"><div class="nas-content"><div class="title-container"><h1>Self-Service tools</h1><img class="wifi" src="/violerts-monogram.png" alt="Wifi logo"></div><h3>Resolve Violations</h3><p>• Proactively address violations with step-by-step guidance and resources.</p><h3>Manage Registrations</h3><p>• Streamline the registration process with user-friendly tools and online forms.</p></div><div class="nas-content"><img src="/static/media/tas_1.f866f55d.png" alt="Violerts Alerts"></div></div><div class="nas-top"><div class="nas-content"><div class="title-container"><h1>Compliance</h1><img class="wifi" src="/violerts-monogram.png" alt="Wifi logo"></div><h3>Stay Compliant</h3><p>With Violerts identifying your property violations and sourcing property data from NYC agency databases, achieving and maintaining compliance has never been easier. Violerts empowers you to proactively manage your property and navigate compliance with ease.</p></div><div class="nas-content"><a href="/property/660%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065/overview"><img src="/static/media/tas_2.6e2a3482.png" alt="Violerts Dashboard"></a></div></div></div><div class="pricing-table-section"><div class="container-fluid"><div class="pricing-header text-center mb-5"><div class="wifi-icon mb-3"><img class="violerts-logo" src="/violerts-monogram.png" alt="Violerts logo" style="width: 120px;"></div><h2 class="pricing-title">Plans &amp; Pricing</h2><p class="pricing-subtitle">No hidden fees, just property-first pricing.</p></div><div class="pricing-toggle text-center mb-5"><div class="toggle-wrapper"><span class="toggle-label active">Monthly</span><div class="toggle-switch"><input type="checkbox" id="pricing-toggle" class="toggle-input"><label for="pricing-toggle" class="toggle-slider"></label></div><span class="toggle-label yearly-label ">Yearly<span class="save-badge">Save 10%</span></span></div></div><div class="pricing-cards-container"><div class="pricing-cards-row"><div class="pricing-card "><div class="plan-header"><h3 class="plan-name">Free</h3><div class="plan-price"><span class="price-amount">$0</span><span class="price-period">/mo</span></div><p class="plan-subtitle">For Individual Owners &amp; Small Landlords</p><button class="plan-button   ">Select Plan</button></div><div class="plan-features"><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Up to 5 Properties</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">2,000 Email Alerts/month</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Property Reports for Your Portfolio</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Get Alerts on Your Portfolio <span data-for="17" data-tip="Get new property alerts on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28 place-top type-dark" id="17" data-id="tooltip"><style aria-hidden="true">
+  	.t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-top {
+        margin-top: -10px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-bottom {
+        margin-top: 10px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-left {
+        margin-left: -10px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-right {
+        margin-left: 10px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t3a2fe8a8-bf12-4a18-bed4-0b0fef6f3d28.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="x-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M12 4L4 12M4 4L12 12" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text excluded">Property Updates on Property Changes</span></div><div class="feature-row"><svg class="x-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M12 4L4 12M4 4L12 12" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text excluded">Portfolio support</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">1 Seat</span></div></div></div><div class="pricing-card "><div class="plan-header"><h3 class="plan-name">Starter</h3><div class="plan-price"><span class="price-amount">$75</span><span class="price-period">/mo</span></div><p class="plan-subtitle">For Small Property Managers</p><button class="plan-button   ">Select Plan</button></div><div class="plan-features"><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Up to 15 Properties</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">70,000 Email Alerts and Notifications/month</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Get Alerts on Your Portfolio <span data-for="18" data-tip="Get new property alerts on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip t7752e18c-5790-4eca-a3f4-037c7cd39863 place-top type-dark" id="18" data-id="tooltip"><style aria-hidden="true">
+  	.t7752e18c-5790-4eca-a3f4-037c7cd39863 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t7752e18c-5790-4eca-a3f4-037c7cd39863.place-top {
+        margin-top: -10px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-bottom {
+        margin-top: 10px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-left {
+        margin-left: -10px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-right {
+        margin-left: 10px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t7752e18c-5790-4eca-a3f4-037c7cd39863.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Stay Notified on property changes <span data-for="19" data-tip="Stay notified on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip t45d2e965-774d-4f40-b876-90f96c36aec3 place-top type-dark" id="19" data-id="tooltip"><style aria-hidden="true">
+  	.t45d2e965-774d-4f40-b876-90f96c36aec3 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t45d2e965-774d-4f40-b876-90f96c36aec3.place-top {
+        margin-top: -10px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-bottom {
+        margin-top: 10px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-left {
+        margin-left: -10px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-right {
+        margin-left: 10px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t45d2e965-774d-4f40-b876-90f96c36aec3.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">1 Property Report for Your Portfolio</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Email Support</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">5 Seats</span></div></div></div><div class="pricing-card popular"><div class="most-popular-badge">Most Popular</div><div class="plan-header"><h3 class="plan-name">Pro</h3><div class="plan-price"><span class="price-amount">$120</span><span class="price-period">/mo</span></div><p class="plan-subtitle">For Mid-Size Managers &amp; Developers</p><button class="plan-button popular-button  ">Select Plan</button></div><div class="plan-features"><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Up to 30 Properties</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Email Alerts and Notifications</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Get Alerts on Your Portfolio <span data-for="20" data-tip="Get new property alerts on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span> <div class="__react_component_tooltip t16aa608c-8499-44da-a71f-eceb33ac634e place-top type-dark" id="20" data-id="tooltip"><style aria-hidden="true">
+  	.t16aa608c-8499-44da-a71f-eceb33ac634e {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t16aa608c-8499-44da-a71f-eceb33ac634e.place-top {
+        margin-top: -10px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-bottom {
+        margin-top: 10px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-left {
+        margin-left: -10px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-right {
+        margin-left: 10px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t16aa608c-8499-44da-a71f-eceb33ac634e.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Stay Notified on property changes <span data-for="21" data-tip="Stay notified on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip t2a5ee630-e4fa-43c6-bb15-61051c32f744 place-top type-dark" id="21" data-id="tooltip"><style aria-hidden="true">
+  	.t2a5ee630-e4fa-43c6-bb15-61051c32f744 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-top {
+        margin-top: -10px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-bottom {
+        margin-top: 10px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-left {
+        margin-left: -10px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-right {
+        margin-left: 10px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t2a5ee630-e4fa-43c6-bb15-61051c32f744.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">2 Property Reports for Your Portfolio</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Call/Email Support</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">10 Seats</span></div></div></div><div class="pricing-card "><div class="plan-header"><h3 class="plan-name">Business</h3><div class="plan-price"><span class="price-amount">$199</span><span class="price-period">/mo</span></div><p class="plan-subtitle">For Large Portfolios &amp; Regional Firms</p><button class="plan-button   ">Select Plan</button></div><div class="plan-features"><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Up to 50 Properties</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Email Alerts and Notifications</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Get Alerts on Your Portfolio <span data-for="22" data-tip="Get new property alerts on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38 place-top type-dark" id="22" data-id="tooltip"><style aria-hidden="true">
+  	.t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-top {
+        margin-top: -10px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-bottom {
+        margin-top: 10px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-left {
+        margin-left: -10px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-right {
+        margin-left: 10px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t56c1ddb8-d4f6-4410-bb5a-a5588e8f1a38.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Stay Notified on property changes <span data-for="23" data-tip="Stay notified on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip te2a7b686-24ec-4e99-9d7f-9ba90467da74 place-top type-dark" id="23" data-id="tooltip"><style aria-hidden="true">
+  	.te2a7b686-24ec-4e99-9d7f-9ba90467da74 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-top {
+        margin-top: -10px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-bottom {
+        margin-top: 10px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-left {
+        margin-left: -10px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-right {
+        margin-left: 10px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .te2a7b686-24ec-4e99-9d7f-9ba90467da74.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Property Reports for Your Portfolio</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Call/Email Support</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Seats</span></div></div></div><div class="pricing-card "><div class="plan-header"><h3 class="plan-name">Enterprise</h3><div class="plan-price"><span class="custom-pricing">Custom Pricing</span></div><p class="plan-subtitle">For Institutions &amp; Nationwide Operators</p><button class="plan-button   ">Get a Quote</button></div><div class="plan-features"><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Custom Number of Properties</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Email Alerts and Notifications</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Get Alerts on Your Portfolio <span data-for="24" data-tip="Get new property alerts on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip tece95d4b-c2e2-41b8-a5bb-4b73d7f24196 place-top type-dark" id="24" data-id="tooltip"><style aria-hidden="true">
+  	.tece95d4b-c2e2-41b8-a5bb-4b73d7f24196 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-top {
+        margin-top: -10px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-bottom {
+        margin-top: 10px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-left {
+        margin-left: -10px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-right {
+        margin-left: 10px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .tece95d4b-c2e2-41b8-a5bb-4b73d7f24196.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text "><span>Stay Notified on property changes <span data-for="25" data-tip="Stay notified on your property from DOB, HPD, DOF, HPD, DOH, FDNY, ECB, DOT, DEC, DEP, DSNY and more!" data-place="bottom" data-effect="solid" currentitem="false"><span class="bi bi-question-circle" style="cursor: pointer;"></span><div class="__react_component_tooltip t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01 place-top type-dark" id="25" data-id="tooltip"><style aria-hidden="true">
+  	.t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01 {
+	    color: #fff;
+	    background: #222;
+	    border: 1px solid transparent;
+	    border-radius: undefinedpx;
+	    padding: 8px 21px;
+  	}
+
+  	.t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-top {
+        margin-top: -10px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-top::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: 2;
+        width: 20px;
+        height: 12px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-top::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        bottom: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(135deg);
+    }
+
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-bottom {
+        margin-top: 10px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-bottom::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 18px;
+        height: 10px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-bottom::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        top: -6px;
+        left: 50%;
+        margin-left: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-left {
+        margin-left: -10px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-left::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-left::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        right: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(45deg);
+    }
+
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-right {
+        margin-left: 10px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-right::before {
+        content: "";
+        background-color: inherit;
+        position: absolute;
+        z-index: -1;
+        width: 10px;
+        height: 18px;
+    }
+    .t9996cd5e-6e4b-4a8c-8a96-3d23ed84ff01.place-right::after {
+        content: "";
+        position: absolute;
+        width: 10px;
+        height: 10px;
+        border-top-right-radius: undefinedpx;
+        border: 1px solid transparent;
+        background-color: #222;
+        z-index: -2;
+        left: -6px;
+        top: 50%;
+        margin-top: -6px;
+        transform: rotate(-135deg);
+    }
+  </style></div></span></span></span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Property Reports for Your Portfolio</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Dedicated Portfolio Manager</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Unlimited Seats</span></div><div class="feature-row"><svg class="check-icon" width="16" height="16" viewbox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="feature-text ">Priority Support</span></div></div></div></div></div></div></div><div class="faq-container"><div class="faq-contents"><div class="faq-page-header"><span>Frequently Asked Questions</span><img class="violerts-logo" src="/violerts-monogram.png" alt="Violerts logo"></div><div><div class="faq-item"><div class="question"><span>What is Violerts?</span><span>+</span></div><div class="answer hidden">Violerts is a property compliance monitoring tool that provides real-time alerts on complaints, violations, and work applications related to your property. It also delivers detailed property reports to keep you informed.</div></div><div class="faq-item"><div class="question"><span>What types of alerts will I receive?</span><span>+</span></div><div class="answer hidden">You will receive real-time alerts in your portfolio via email when Violerts detects new violations, complaints, or work.</div></div><div class="faq-item"><div class="question"><span>Can I sign up for notifications to keep track of any changes in my property?</span><span>+</span></div><div class="answer hidden">You will be able to receive notifications when Violerts detects any change in violations, complaints, or work orders.</div></div></div><div class="faq-page-link-wrapper"><a class="btn btn-primary faq-link-button" href="/faq">View All</a></div></div></div><div class="footer d-flex justify-content-around"><div class="footer-section logo-section"><div><img src="/violerts-logo-3-white.png" class="logo logo-beta" alt="violerts"></div><div class="company-icons"><a href="https://www.azark.com" target="_blank" rel="noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAPPSURBVHgBvVjLUhpBFL2MWCVQUuPSVcjGhWUqIA8DmgryBfELhPyA5rFX/yD5guAXmFXcBMEHgryrzM7NWGXiLkCBpeUz944w0jzGmR7gVHV1T0/PzJlzb9/u2ybgQDabDWLlNJlM77A4Hx4eRLwWG7crWCQq2L+LJeHz+UqgEyatA4vFonh/f7+CzTB+zAH6IOGzG3d3dwm/3y9peUATsXw+v4ZkVuFJFV5IqHDU7XZvPDdQlRiq5MC/3MKmE/oL6ebmZlFNPaHXjVwut4ykigMgRXCMjo4W8Rvvew0w9SKFVRSGg7DH49ls7+wg1viLLRguOsgxxBo+ReYz6uR6UUGfc7X6HONjOKXjvKS+Rzfh+voaOCGizzFWUog1QoIDOFAoFOHk5ASOj3+DATgxcK9DKzEyIVZh4MSvWEyuf25vw+3tLfACY9wKBXKFGJowyKtWvlCASqUity8vL+EgmQQDEPHHVhViiDXgRCy2w1wnk4dwdXUFvEDVlmVimUzG2Q+1mri4uIDkYQoMwEGbBAEZBoED+DMdajWRyRwZUg3hJFMGgQPpo6MOtZqo1eqySQ1AVuwF6ASptb9/wPRNTk4y18lDfl9DTq9JMQfoRDabY9SamJiAD5EwWCwWpY9IGfA1kYjpivSVahViO6xvBQJ+sNls8HZhgelPYujgVE0UdD4ARYzytVrt6Q2iCHM+n9yeezMHVqtVuSerxulrZnjco2tSjdRKpdNMXyi0CGazWW5bxsbgy+dPGGgNzUj5U/TGqlZi6VQa6vW6ck2+NTU1xYwZQ3JUDEIScIZpymDK5TIUS+xQn88L9vFx6DeQ0yn5WELL4Hg8wfgWqTUfCMCAkCBTPqtYN7U8HrfiW91Ay1WqJVwIIwKGlIgmM1MuKni93gS2T9UGxhO7gDtb5dpms4J7dlbtEZienoZ/+EN/z8/lcnb2B3b39kADJEqQhQbDaK9RpBbmAUxfKBQCu90OaqAZ2m5qCh3lHstYE5QYUy0TQ5N8hcew0YH2hZri1quZGdCCwHyAMR1tIlPqq4FE2To1lGSEtrW4RnHvy/oBtNwGutY6tZksCU02qARXCyRM4V42L5glaWRkZAl6mHTAoPRtsbWDIeZyuejQ4yMMH5H2c4yORRxPYqJILgJDAs7CCJrwR3t/190FkcNq0GatECmMWdFuN589hqLsnDdZUUEJfWpJ7RhK08EdhRJBEJb7QLCC7/jWDAlq0HPUSeoFsclzlHBKqwsFcpxgmtxDM7FWUC7aSPuCWDuwpoSm9XC42thOJbCUGuuxLvwH7pHFznhcs5EAAAAASUVORK5CYII=" alt="Azark logo"></a><a href="https://aapc.nyc" target="_blank" rel="noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAARVSURBVHgBvVhJS2NZFP4S44z4EJdKPQcQ54gDCmqnNq4Eu1zoRlDBjauqBt1qFfgDunfutMCVKGlduvG17hxIFAdw6ogiCqIpRHC2z7nGdGLeFPPMB5f73p3e984595x7rg3vwPLysosqp81m+42K8/n5WaJ3KdDtp+LjQu3/UFHq6uq8iBI2swM9Ho/09PT0lR576GMyooOP5v54fHxUGhoafGYmmCK2uro6TGS+4X+pvBc+kvB4dXX1D6OBusRISjL9pZsenbAWvvv7+8960rNrdaysrHQTKc8HkGLIiYmJHvrG71oDbFqkqBpHfNBTU1Pz821jBLHAX7gRX0SQCyMWsClWn6qRn5ycYGxsDGQfyMnJQV9fHyyCn9asCrW5MBujLT0PnZ03MzODwcFBDA0N4fb2Fl5v1O5JCxLZXJiWgsQCLkHWmkkqRmNjI5KSkmC321FcXIy1tTVYCCc57u9hxFiFVPXozaJJKC8vD77n5+djb28Pd3d3sArk476yIw8SIxW6jKRFxhnWJssvw4+OjmAhpIeHh29BYoRhvdEsrdra2oh2btvY2ICVIKl1C2JLS0tOPWltb29HSOsVpaWlWF9fh8WQ+ZBgJ4YuvVG889SkxWCXwTa2v78Pi+FkVbq0end3d1FQUKA5Ozk5Gbm5udjZ2YHFEBL7pNXLtlVVVaW3gHAbm5ubsBLEqZIlJqt1spcvLCwEOT7dRSoqKnB6eoqrqytYCImJqXp6tq3KykoYITMzU6jbwiggiDm0etiwDw4OQDtWvJOvE4XfQwvFVmRlZWFxcREpKSkiKpAqRElISAg+czuDa94wZ2dnqK+vR0ZGhur3mRif0SOkxioyi+zsbCExdh9paWmm5mxtbWFiYgL9/f1q3X7+jV+IEXl5eXA4HFHFzvPzc2GbGvDZSR2WGAfbI0vBCJeXlxgdHcXs7CxKSkpUxxCnQ1alQqUNMYKDutvtFsch9m9vQTEQ8/PzWFhYEM8tLS1obm7WWk5hYpZIjP3Z9PQ0jo+PI5wyO+CpqSlcXFyITdXV1SXsUgucizoo3Ch0ejik90+IAampqeKjHNRfibHaJicnRQThHdvW1oampiajpXycIDsCDMdpSw8jRpSVlWFubg6tra1CbYqi4ObmRthfe3s70tPTDdfgxJhrcebnwxn5o38RY0Lr9/sxMjIiCFxfXwvn29HRgaKiIrNLBPNN4fUoHvpJan8hRkiShM7OTnH8ZpUNDAxEQ4o19/M1IQnLksjWPirBNQMfnfvyXl/CsiQKIV/wEgniDU7fPoc2hBEjlfKlxx+IP3rf3mNE3F3QTQzv0F7ECbQLe0mFf79tV71UYXJUfbRa/UyKfNa4WqfhNRRn5++4qDOCl2zqi941lKmLO86Q6RzVbQFB4ZYo2nw3GhjNVSdLz0WPw+8geMjRhY5Gf7LPNDPBNLFQcC4aSPtcVMt4ibOhl8O/AscphYqX4zGixH8OMOusHTHYaAAAAABJRU5ErkJggg==" alt="AAPC icon"></a><a href="https://arkco.nyc" target="_blank" rel="noreferrer"><img src="/static/media/footer_arkco_logo.89efabef.png" alt="Arkco icon"></a><a href="https://bvs.nyc" target="_blank" rel="noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAARLSURBVHgBvVhLT9tAEJ6E8BKv8BACBNQSSCAEIuEpJKABAefyC0p/QXviWvgH7S9ouHGjZxA0FQckXuGIEA9HHJBAgCPEQzw7n2UvdkKI16R8kuWZ9a79eWZ2dmc95AJra2shvgU8Hs9HvgJPT09+1v3GY40vFRe3/+Ur0tPTs0WS8DjtGI1G/Y+Pj19ZnOCPKSQHlcdOPzw8RPr6+lQnAxwR29jY+M5kvtGzVdxCZQuHOzs7p9N1fJUYW0nhv5xjMUCZhXp3dzf0mvW8qR6sr69/ZlLR/0AKULKzs6P8jU+pOnhSkeJbmN4HE11dXTOJjUnEjL+Yo/dFEjkbMSOm4L63BrksNI65oDXmfNanPKX/ZIIUW51mZ2eF3tDQQHt7e7pcWVlJk5OTiUP8HHPwUtBsEMFvpASFMoD5+XmbfnV1JeShoaFUwwKcuKfISgwu5NsEZQA7Ozt0dnYmdFjr6OhIlwsLC6mjoyPlWM5xX5HIBTF2YShT1lpaWrLpNzc3Qm5ubqasrKzXhvvv7++/CWKM75QBnJ+f0+7urtART5qmCX1sbCztO9hqSFXkW11dDaSz1vLyMl1fX+tyXl4eBgt9YGCA8vPzdTkxtoqKiuj4+FiXGxsbqaysjBxAwSbBxx8JpeuJl6+srAi9rq6ODg8PhQ5LcDjQ9va2aEM8OQz6lxCAK0NpewXsq5LX+7ySwZqc+2hzc5MuLi5Ee0lJiQj60tJSampqIgmEvGyxD+l6YWbV1tYKHRasqanRZbhUVVVaXFy0jYHLTQwPD5MMmFM7fl1x0rmlpUXIIGP98MLCAp2cnAi9qqqKDg4OhC5pLcAPYo4yPYKcs7PQT09PRdDzcmLrW1BQoMccwGug06BPIuYIIKEoitDj8ThVV1frbo7FYqId8WSNtcHBQXIDENOcdh4ZGUlqu7y8tL+QJ4aZIvAjZixKQgOxuNPesA5ykwnE0e3tra2P3/8cGb29veQSqpeTq1QFw1sTIfNY27pYUVEhdhFwaXd3N7kBvzcGi0VkBmESpEJ5ebmQkenfgAiISVkMkwAuTQQsZE0Zo6Oj5BaoRb1s7gjLMZmBL30US5Dp1tbWVjcpwoSKAtlrMAzLjKyvrxc5zIQ1x/X395NboDDGXSfm8/l+kETayMnJsX0c25v9/X1dhkvfEF8qqnVBLBgMamy1nzJv4DFCtqYQJ3uuVGAOM2ZBIjI/x9oUSUwEWAmTABbCBhHIzc11sy6aUA0OZCMG8LZ3nCRc2t7erucuM+jb2tqouLiYXADlm23DllTwcrWE05xf9L4Y58X+t7UhaRHnk5gw74e+0DuBZ+GXRFLAi7sLkOOblFtdQAMpzlnhlx6mPYZCdZ6p0s6CLY6p8deOoRwd3KFC5u3M5wwQ1NOSdfa9iRhgWC/EopujhBhWFyRy5EwnAxwTswK1qFH2hfiu8B0FjfVwOG5spyJ8bRnrsRT+ATrJvIeVuWCeAAAAAElFTkSuQmCC" alt="BVS icon"></a><a href="https://az-title.com" target="_blank" rel="noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAPiSURBVHgBxVhLTxNRFD4tJWAIMGxY4rTuKJWp0CaUV4EFRjbiHwB+gZqoW8pejf6DsgF2kIgLDI9RARPogyAEUZIOkuACpFMWSMLLc65tbZk+Zqa0/ZLJ3Dtzb/vNOed+95xrAB1YXV11400wGAydeAlXV1cc9rnoaxkviS58/hEv0el0roFGGNQODAaD3OXl5WNsDuKf8aANEs4dubi4EFtaWiQ1E1QR8/v9w0jmCfy3il5IaGFvU1PTSLaBGYmhlXj8yklsCnCzkM7OzroyWc+Y7oXP5xtAUsE8kCLwpaWlQfyPh+kGGNKRwpsXCoPB5ubm0esPFcSiXzEJhYWCXBKxaEyR+3INcq2QMebsiTGXFGO4pBeKQIrAYcwleSlOLCoJPBQPAgq3J9ZhriQXkrWKTIwgl5SUmO12u2yiHpJy6yV1dHQEL1+9Zu2amhq4Z7fH3+FvQkiSIBQKsf6L58+A4zJGCnd+fk5C7jFFHwyDTmxtfQOTyQT4g2Ctr4eenm7FmI2NTRifmFD1e7gzkFR5jCsrK4Jea4XDYaioqIDOjg7W9/n9cHp6qhjX0GCF9vY2UAmekgQjMnSDTpC1BKERXK0uqKqqYqRm5+ZTjr3f25vNjYkQaFW6QSfKysrY/VZ5OXR3d7H28vIyHB7+hhzBLHYbdMAfCIDljiXedzocYDabWXtyagpyAXJqJIvxoAMROQI111wTC3xahT92diAHcERMs9Jvb38HnucVzy1osbs2G2tPT79PuRC0ENMMsojFYk75rq/vAZRjzB0cHGC8fQG9IGKylgkkEbW1tWnfV1ZWQqvLxdqLS0t6rSYTsYiWGYFAEGy2hoxj2tpaobq6mpF6hy7VAcmI4qq6giFrnfw5AcwEMo4jGSGXEnAfhp97e6AFyGmXLCaqnbC+/hWtkazgY2PjqdXeao3Lx8zMB9AIkYipshhZ6/j4WCERmdQ+Fmu0WObnF0AtqBY1ORwOEdPpXeynFdpPnxdBFEWWPYRlWUGO1P7X/j7U1dWxDT2Gjc3NeHt2bg7kiAyP+vshCyQqkFk+Rgkaqq3uDOMmgSnYEBLzMh3Dr3wDGmUjT5CoWqcGI0YZI/r1LRQZyGE0VpAkVUkYa/kqcNVAwhIuvp0kbUmYb1NkFsOlVL51JT5IIoYupUOPp1B4DF0/x1Bs4ngS40VyQ1Ag0CpEFyoSuJTZBZHDW77dKsekIdXLrMdQeao31zCm+jMdQ6k6uCMBNhqNAzdAkMkS7jaebAO1HHWS9dzY1HOUsItzvCTkpJlqJqgmlgiqRaNlnxvvPPzbZxMPhyPRdErEa432Y9CIv3nJsr4wBRa0AAAAAElFTkSuQmCC" alt="AZ-Title icon"></a><a href="https://www.vps.nyc" target="_blank" rel="noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAQUSURBVHgBzVg7SCxZED3Tjh8UdQwUxeD1A8Fw2y8K4vaAP0TEh4JGflAEo13Djd4zNdpNjcZATYSnICIG7qwYiL8Z0EBFsZ+JoKjzUDTwt1V3x95u59czzqgHem7fuvf2nK6qrlt1bYgB6+vrKjWKzWb7lS7l6enJQX2Hf9hHl8YXyf+hy11ZWelFlLBZnejxeByPj4+/0W0v/ZmM6KDR2pGHhwd3dXW1ZmWBJWKbm5tficzv+F8rsUIjDbvKyspGIk0MS4y0JNNbfqdbBfGFdnd35wynPSnUwMbGRg+R8iSAFENOTk720H+0hZpgC0WKGhfeBr3l5eXjL4UBxPxv8R1viwByJmJ+n2LzvdbJo4WPfK7E6HMmH6NP+u93IMVwkM+ZrKQT84cEGe8HhQL3t+eOMCWbkLX1zsQYvqSkpM8lJSU+oTEipX4AUgzH/f09B3LdlF/xQUA7Q49o19bWFEmSPPhAIOs5JWKo4uNBsdOPapRMTU1ha2tL7+fm5mJ4eBj0OcMq5ufnOTWyPL+wsBADAwNGkWonjX0ySlpaWnB0dISLiwvRPz09xezsLDo6OmAFXq8XS0tLiAZ5eXmmPnH6hZ1fNgozMzPR3t5umri6uspxDpFweXmJmZkZRIuCgoKXIgebMiDSFxcXo6amBisrK7qMtVZUVITs7GyEwvT0NK6vr/U+z21ubgbFJoSDLMtBiQVFa2sr9vf3hSkZNzc3mJycxNDQUND5y8vL2NvbM8mamppASSFiAZvSF3RAktDd3W1y+sPDw6D+wyZkhzeC8nxUVFQgRojI/zPUaH5+PhobG02yhYUFHB8f632KORgbGwNFbF2Wk5ODtraQOaAVaBI9OGwFo6qq+JyfQdsXJiYmcHV1JfqLi4s4Ozszrenv70dKSgpiBXH6wRpzR5rIJk1LS9P75+fnmJubE/cHBwemuXV1dULTr4Q7aXBwMI3iRm+4Wenp6UhNTcXu7q4uOzk5Edrr7OwEJZfCpLW1tYLYa0HP+kOkPZROa9R8irRgfHwc29vbJpmiKGhoaAgIkq+ARmn2Z8nP0GVlBUf/rKwsk4wj/ejoqAjC8QAXxtwKYna7/U+ECBtGZGRkoKurK0BeX1+PqqoqxAEaV+t8oxcjnNaSr1nKy3Z2dkRAvb29RWlpKZxOJ+IBstwIxb5vJmIM8rVEFbhWIHzruWOqkmhP+wILJk0AuHwzqd1EjIoAPvQYxtuj7+U5RsDZBW26LiLXhzcCfYV9ZMKAXCnooQqToybRZvUxKdrsXcEGIx5DJaje9JJPfQl3DGXp4I5DCaVBPXEg6KNn/PUcEsIhmqNO1p5Kt7EcJfzg3YUDOVfZVhZYJmYE16L+sk+lVsZ/+6zxcPinP51y0+UlDbkRJf4F2Vir1s32QE0AAAAASUVORK5CYII=" alt="VPS icon"></a><a href="https://www.violerts.com" target="_blank" rel="noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAUBSURBVHgBzVhZSyxHGD0z7vuo4IYaV3B3XEEFVxREMLn+gasIvmmub3m73ncxyT/w+qKIcNVHBTNRBPcZwRXUtPsGZtwQ93xfZWYyMzqbUeceKLq7urrr9PedOtVVMrwA09PTpXRQymSyEirKx8dHBV0rdLe1VCQuVP8nFVV+fr4GDkJmb0O1Wq14eHj4mU7rqbMYOAaJnv1yf3+vKigokOx5wC5is7Ozn4nMJ/wXlZdCogh35uTkfLHV0CoxilIMfeU3OlXidSHd3t6WWYue3NKNmZmZj0RK/QakGDFubm5q6uMnSw1klkjRoRPvg/rc3Nyv5pVPiOm+4hveF0/ImRDTaYrT939F7ii0pLksY82ZaIyG9B9OIMVQkOZMsmQgprOEGDgPSjLuNv2FSCWnkKPlZGIMrYuLS2xWVpbWla+IVKk9pPb397G6uort7W3s7u6C9Ii7uzu4uroiKCgIwcHBSEhIQGpqKjw8PPACKOh9bORtImKUxr+sEVtbW8Pw8DDW19fFtb+/P8LCwhAQECCur66ucHl5KQgzUdILlEolqqqqEBgYCAch0QiNlU1NTSnlcrn6uRYnJyfo6enBxsYGfH19UVhYiLS0NERERFh868rKCjQaDdsO6L2orKwUxRFQkMpkJLhPNH/9an5zfn4efX193AglJSUoLi52KD38Uf39/VhaWkJkZCTq6+uhUNg34KnPVpempqZfiFiS+c329naRsubmZhEl1pExyHdwdnaGi4sL1ugT0l5eXiARi+dIKlhYWEB6ejo8PT1hB65lFPJn50NKMVJSUkQKDa2vrzE5OYnFxUXs7e0JbenB4o+NjUVRURGio6NN3kVZQW9vL8LDw9Ha2goKBGxAYmJ/ww5TZe10d3cLkTNCQ0NFRxyR09NTMWI5egwWfk1NjYnwR0dHMTg4KCRRW1trqzthFzZJDQ0NicJfyiONB4FxJPXgSHI7Fr8kSWhsbBTkGUzo8PBQEGQ7iY+Pt9algjXWBhsYHx/Hzc2N0FtGRgbc3d2fbRcSEgKa7wwkl5eXBQlvb29RFxcXh4mJCRwdHSEvL89qn0yMDc2qIjMzM8UX+/j4GOp4tB4fH+Pg4ED4lrH4ORrk4ELwOzs7oH9+Uc/t2OfYSnhA+fn5WepSpPIUDk7cY2NjGBkZwfn5uaEuOTkZdXV1Bl1VVFSIAcK2w0TINEU9R5TTPTc3Z80PJTl9uUMrGJ6SBgYGhF1wJMrLy5GYmCjS1tHRIaKoB+uRdcmjUg+OEvsam7YlEKdNjpiKyo+wE2wF1dXVyM7ONhl17FU8S3R1daGlpUWkjUcu64qnMq1WazDYqKgoETErUPFvj0MRY+PkNJnPgbTyEeli29ja2jLUc3QYm5ubhjqe7NkTLYHXonIaHSp+Dq8AJsZR4TTrkZSUJGYQ4+mII2ZF+BIvkIUF8w8aaeEzvgPQ9NZAxDrFHyy592/4d2nvbEi8WucTQYz/GCmvv8PJIA5f9QsSk9nU0oT+ThA/iPoLk1USufUHOCelvHwrM64wIUYp5U2PVrw/Gsz3MZ7sXZAfdRK5BrwTeBRSCvvN65/dVGFydHjrtGr11vDcTZvbUG+03tSQpj5Y24aya+OODZhWPB9fgaCwJZpt2mw1dGSrk6NXSqcv2UrYpGc62cjZM+15wG5ixuC1KA2QUjotpWMMHX+A6ebwqe53SkVFo5uPHcI/JiJKfFtxP08AAAAASUVORK5CYII=" alt="Violerts icon"></a></div><div>Copyright © 2026 Violerts - AZARK - All Rights Reserved</div></div><div class="footer-section site-links"><div class="footer-section-header">Sitemap</div><div><a href="/">Home</a></div><div><a href="/sign-up">Create Account</a></div><div><a href="/backend-search">Backend Search</a></div></div><div class="footer-section site-links"><div class="footer-section-header">Legal</div><div><a href="/use-policy">Acceptable Use Policy</a></div><div><a href="/disclaimer">Disclaimer</a></div></div><div class="footer-section contact-links"><div><a href="tel:12124016011"><i class="bi bi-telephone"></i><span>1-212-401-6011</span></a></div><div><a href="mailto:admin@violerts.com"><i class="bi bi-envelope"></i><span>admin@violerts.com</span></a></div><div><a href="https://maps.app.goo.gl/3S2kgXWk48vREADu9" target="_blank" rel="noreferrer"><i class="bi bi-door-open"></i><span>130 W 37 St, Ground Floor, New York, NY 10018</span></a></div></div></div></div></div><div class="toast-manager" style="position: fixed; top: 20px; right: 20px; z-index: 9999;"><div class="toast-container"></div></div></div><script type="text/javascript">!function(e){function r(r){for(var n,i,l=r[0],f=r[1],a=r[2],c=0,s=[];c<l.length;c++)i=l[c],Object.prototype.hasOwnProperty.call(o,i)&&o[i]&&s.push(o[i][0]),o[i]=0;for(n in f)Object.prototype.hasOwnProperty.call(f,n)&&(e[n]=f[n]);for(p&&p(r);s.length;)s.shift()();return u.push.apply(u,a||[]),t()}function t(){for(var e,r=0;r<u.length;r++){for(var t=u[r],n=!0,l=1;l<t.length;l++){var f=t[l];0!==o[f]&&(n=!1)}n&&(u.splice(r--,1),e=i(i.s=t[0]))}return e}var n={},o={1:0},u=[];function i(r){if(n[r])return n[r].exports;var t=n[r]={i:r,l:!1,exports:{}};return e[r].call(t.exports,t,t.exports,i),t.l=!0,t.exports}i.m=e,i.c=n,i.d=function(e,r,t){i.o(e,r)||Object.defineProperty(e,r,{enumerable:!0,get:t})},i.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.t=function(e,r){if(1&r&&(e=i(e)),8&r)return e;if(4&r&&"object"==typeof e&&e&&e.__esModule)return e;var t=Object.create(null);if(i.r(t),Object.defineProperty(t,"default",{enumerable:!0,value:e}),2&r&&"string"!=typeof e)for(var n in e)i.d(t,n,function(r){return e[r]}.bind(null,n));return t},i.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return i.d(r,"a",r),r},i.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},i.p="/";var l=this["webpackJsonpviolerts-ui"]=this["webpackJsonpviolerts-ui"]||[],f=l.push.bind(l);l.push=r,l=l.slice();for(var a=0;a<l.length;a++)r(l[a]);var p=f;t()}([])</script><script src="/static/js/2.cf7cdad4.chunk.js" type="text/javascript"></script><script src="/static/js/main.de821d64.chunk.js" type="text/javascript"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"d2fcf7b4fc3f454b80eda036736c17f4","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script><script src="https://maps.googleapis.com/maps/api/js?libraries=places&amp;key=AIzaSyBBqQ6GSDSaPtXXR0ksIIQCCmma48UY8Lw&amp;callback=__REACT_GOOGLE_AUTOCOMPLETE_CALLBACK__"></script><div class="pac-container pac-logo hdpi" style="display: none;"></div><div class="pac-container pac-logo hdpi" style="display: none;"></div></body></html>

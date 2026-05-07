@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sign Up — Violerts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container" style="display:flex;align-items:center;gap:32px;width:100%;">
+    <a href="index.html" class="brand-block"><span class="v">Violerts.</span></a>
+    <nav class="nav-links">
+      <a href="backend-search.html">Search</a>
+      <a href="faq.html">FAQ</a>
+      <a href="index.html#pricing">Pricing</a>
+      <button class="theme-toggle" aria-label="Toggle theme">●</button>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="signup-wrap">
+    <h1>Open <i>your</i> file.</h1>
+    <p class="sub">Free to start. Up to five properties. Two-thousand alerts a month. No card.</p>
+    <form onsubmit="event.preventDefault(); alert('Demo only — connect to your auth provider.');">
+      <div class="field"><label>Email address</label><input type="email" placeholder="you@company.com" required /></div>
+      <div class="field"><label>Full name</label><input type="text" placeholder="Last, First" required /></div>
+      <div class="field"><label>Password</label><input type="password" placeholder="••••••••" required minlength="8" /></div>
+      <div class="field"><label>Phone <span style="opacity:.7">(optional)</span></label><input type="tel" placeholder="(212) 555-0100" /></div>
+      <button class="btn-primary" type="submit">Submit application →</button>
+    </form>
+    <div class="signin-line">Already on file? <a href="#">Sign in</a></div>
+    <div style="margin-top:18px;font-family:var(--mono);font-size:11px;letter-spacing:0.1em;color:var(--ink-3);text-align:center;text-transform:uppercase;">
+      By submitting, you accept the <a href="use-policy.html">Acceptable Use Policy</a>.
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
